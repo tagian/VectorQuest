@@ -1,0 +1,1830 @@
+[Neural LSH]
+Query: 0
+Nearest neighbor-1: 10598
+distanceApproximate: 1.686664342880249
+distanceTrue: 1.686664342880249
+Nearest neighbor-2: 48642
+distanceApproximate: 1.7495760917663574
+distanceTrue: 1.749576210975647
+Nearest neighbor-3: 9814
+distanceApproximate: 1.8601559400558472
+distanceTrue: 1.8601559400558472
+Nearest neighbor-4: 45207
+distanceApproximate: 1.9852417707443237
+distanceTrue: 1.905901551246643
+Nearest neighbor-5: 15722
+distanceApproximate: 2.0078048706054688
+distanceTrue: 1.9852417707443237
+Nearest neighbor-6: 34254
+distanceApproximate: 2.0135810375213623
+distanceTrue: 1.98931086063385
+Nearest neighbor-7: 22364
+distanceApproximate: 2.0189144611358643
+distanceTrue: 2.003147602081299
+Nearest neighbor-8: 49019
+distanceApproximate: 2.026700973510742
+distanceTrue: 2.007805109024048
+Nearest neighbor-9: 20715
+distanceApproximate: 2.0271494388580322
+distanceTrue: 2.0135810375213623
+Nearest neighbor-10: 15886
+distanceApproximate: 2.0283288955688477
+distanceTrue: 2.0189146995544434
+Nearest neighbor-11: 6266
+distanceApproximate: 2.032466411590576
+distanceTrue: 2.0205047130584717
+Nearest neighbor-12: 20548
+distanceApproximate: 2.036651134490967
+distanceTrue: 2.026052951812744
+Nearest neighbor-13: 20646
+distanceApproximate: 2.0438647270202637
+distanceTrue: 2.026700973510742
+Nearest neighbor-14: 20639
+distanceApproximate: 2.0461137294769287
+distanceTrue: 2.0271494388580322
+Nearest neighbor-15: 27190
+distanceApproximate: 2.0544822216033936
+distanceTrue: 2.0283288955688477
+Nearest neighbor-16: 30304
+distanceApproximate: 2.0608131885528564
+distanceTrue: 2.029572010040283
+Nearest neighbor-17: 20283
+distanceApproximate: 2.0810770988464355
+distanceTrue: 2.0320332050323486
+Nearest neighbor-18: 29681
+distanceApproximate: 2.081212282180786
+distanceTrue: 2.032466411590576
+Nearest neighbor-19: 1548
+distanceApproximate: 2.1026222705841064
+distanceTrue: 2.0341475009918213
+Nearest neighbor-20: 23476
+distanceApproximate: 2.1036925315856934
+distanceTrue: 2.036651134490967
+Nearest neighbor-21: 17481
+distanceApproximate: 2.106820583343506
+distanceTrue: 2.0386128425598145
+Nearest neighbor-22: 27158
+distanceApproximate: 2.1114206314086914
+distanceTrue: 2.0438647270202637
+Nearest neighbor-23: 34498
+distanceApproximate: 2.112056255340576
+distanceTrue: 2.0461137294769287
+Nearest neighbor-24: 43709
+distanceApproximate: 2.1164000034332275
+distanceTrue: 2.0474014282226562
+Nearest neighbor-25: 28507
+distanceApproximate: 2.1170601844787598
+distanceTrue: 2.0544822216033936
+Nearest neighbor-26: 43033
+distanceApproximate: 2.1180574893951416
+distanceTrue: 2.0555717945098877
+Nearest neighbor-27: 20586
+distanceApproximate: 2.127836227416992
+distanceTrue: 2.0576090812683105
+Nearest neighbor-28: 44984
+distanceApproximate: 2.1371917724609375
+distanceTrue: 2.0608131885528564
+Nearest neighbor-29: 40722
+distanceApproximate: 2.137256383895874
+distanceTrue: 2.0625410079956055
+Nearest neighbor-30: 47329
+distanceApproximate: 2.161898374557495
+distanceTrue: 2.0810770988464355
+Nearest neighbor-31: 18828
+distanceApproximate: 2.163865327835083
+distanceTrue: 2.081212282180786
+Nearest neighbor-32: 40446
+distanceApproximate: 2.163865327835083
+distanceTrue: 2.0818190574645996
+Nearest neighbor-33: 42921
+distanceApproximate: 2.1649532318115234
+distanceTrue: 2.084345579147339
+Nearest neighbor-34: 6041
+distanceApproximate: 2.1778523921966553
+distanceTrue: 2.0985774993896484
+Nearest neighbor-35: 45769
+distanceApproximate: 2.179058313369751
+distanceTrue: 2.1026222705841064
+Nearest neighbor-36: 2255
+distanceApproximate: 2.1812140941619873
+distanceTrue: 2.1036925315856934
+Nearest neighbor-37: 32741
+distanceApproximate: 2.1828014850616455
+distanceTrue: 2.106241226196289
+Nearest neighbor-38: 17124
+distanceApproximate: 2.1856470108032227
+distanceTrue: 2.106820583343506
+Nearest neighbor-39: 12684
+distanceApproximate: 2.185683012008667
+distanceTrue: 2.1069836616516113
+Nearest neighbor-40: 40603
+distanceApproximate: 2.188070058822632
+distanceTrue: 2.1085269451141357
+Nearest neighbor-41: 28514
+distanceApproximate: 2.1932945251464844
+distanceTrue: 2.108813524246216
+Nearest neighbor-42: 14036
+distanceApproximate: 2.1937389373779297
+distanceTrue: 2.1103568077087402
+Nearest neighbor-43: 2115
+distanceApproximate: 2.197035312652588
+distanceTrue: 2.1110646724700928
+Nearest neighbor-44: 6444
+distanceApproximate: 2.197634696960449
+distanceTrue: 2.1114206314086914
+Nearest neighbor-45: 17981
+distanceApproximate: 2.1996009349823
+distanceTrue: 2.112056255340576
+Nearest neighbor-46: 44937
+distanceApproximate: 2.2046573162078857
+distanceTrue: 2.1140947341918945
+Nearest neighbor-47: 10724
+distanceApproximate: 2.208160161972046
+distanceTrue: 2.1159980297088623
+Nearest neighbor-48: 11497
+distanceApproximate: 2.21382474899292
+distanceTrue: 2.116039991378784
+Nearest neighbor-49: 3513
+distanceApproximate: 2.216257333755493
+distanceTrue: 2.1164000034332275
+Nearest neighbor-50: 2995
+distanceApproximate: 2.2166168689727783
+distanceTrue: 2.1170601844787598
+
+Query: 1
+Nearest neighbor-1: 10598
+distanceApproximate: 1.67148756980896
+distanceTrue: 1.67148756980896
+Nearest neighbor-2: 48642
+distanceApproximate: 1.7197006940841675
+distanceTrue: 1.719700574874878
+Nearest neighbor-3: 9814
+distanceApproximate: 1.8396110534667969
+distanceTrue: 1.8396110534667969
+Nearest neighbor-4: 45207
+distanceApproximate: 1.9827921390533447
+distanceTrue: 1.9124982357025146
+Nearest neighbor-5: 22364
+distanceApproximate: 2.0014829635620117
+distanceTrue: 1.9827921390533447
+Nearest neighbor-6: 15886
+distanceApproximate: 2.0025157928466797
+distanceTrue: 1.9933228492736816
+Nearest neighbor-7: 15722
+distanceApproximate: 2.0049986839294434
+distanceTrue: 2.0014829635620117
+Nearest neighbor-8: 34254
+distanceApproximate: 2.009455680847168
+distanceTrue: 2.0025157928466797
+Nearest neighbor-9: 49019
+distanceApproximate: 2.0165536403656006
+distanceTrue: 2.0049986839294434
+Nearest neighbor-10: 20715
+distanceApproximate: 2.0201961994171143
+distanceTrue: 2.008073329925537
+Nearest neighbor-11: 27190
+distanceApproximate: 2.028074026107788
+distanceTrue: 2.009455680847168
+Nearest neighbor-12: 20548
+distanceApproximate: 2.02882981300354
+distanceTrue: 2.015346050262451
+Nearest neighbor-13: 6266
+distanceApproximate: 2.031912326812744
+distanceTrue: 2.0165536403656006
+Nearest neighbor-14: 20646
+distanceApproximate: 2.0380594730377197
+distanceTrue: 2.0201961994171143
+Nearest neighbor-15: 20639
+distanceApproximate: 2.0382347106933594
+distanceTrue: 2.028074026107788
+Nearest neighbor-16: 30304
+distanceApproximate: 2.038325071334839
+distanceTrue: 2.02882981300354
+Nearest neighbor-17: 29681
+distanceApproximate: 2.058562755584717
+distanceTrue: 2.031912326812744
+Nearest neighbor-18: 20283
+distanceApproximate: 2.0605647563934326
+distanceTrue: 2.034726858139038
+Nearest neighbor-19: 23476
+distanceApproximate: 2.0860891342163086
+distanceTrue: 2.035952568054199
+Nearest neighbor-20: 43709
+distanceApproximate: 2.0877392292022705
+distanceTrue: 2.0365588665008545
+Nearest neighbor-21: 1548
+distanceApproximate: 2.097005844116211
+distanceTrue: 2.0380594730377197
+Nearest neighbor-22: 27158
+distanceApproximate: 2.1040635108947754
+distanceTrue: 2.0382349491119385
+Nearest neighbor-23: 17481
+distanceApproximate: 2.1068577766418457
+distanceTrue: 2.038325071334839
+Nearest neighbor-24: 34498
+distanceApproximate: 2.1083035469055176
+distanceTrue: 2.046396255493164
+Nearest neighbor-25: 28507
+distanceApproximate: 2.113499641418457
+distanceTrue: 2.0478076934814453
+Nearest neighbor-26: 20586
+distanceApproximate: 2.119297742843628
+distanceTrue: 2.0501503944396973
+Nearest neighbor-27: 43033
+distanceApproximate: 2.1268818378448486
+distanceTrue: 2.055065631866455
+Nearest neighbor-28: 40722
+distanceApproximate: 2.1276562213897705
+distanceTrue: 2.058562755584717
+Nearest neighbor-29: 44984
+distanceApproximate: 2.1384401321411133
+distanceTrue: 2.0605647563934326
+Nearest neighbor-30: 42921
+distanceApproximate: 2.155747175216675
+distanceTrue: 2.0606837272644043
+Nearest neighbor-31: 47329
+distanceApproximate: 2.1654696464538574
+distanceTrue: 2.063138246536255
+Nearest neighbor-32: 32741
+distanceApproximate: 2.1669962406158447
+distanceTrue: 2.068767786026001
+Nearest neighbor-33: 12684
+distanceApproximate: 2.167327642440796
+distanceTrue: 2.0796163082122803
+Nearest neighbor-34: 40446
+distanceApproximate: 2.167717695236206
+distanceTrue: 2.0860891342163086
+Nearest neighbor-35: 18828
+distanceApproximate: 2.167717695236206
+distanceTrue: 2.0877392292022705
+Nearest neighbor-36: 6041
+distanceApproximate: 2.171063184738159
+distanceTrue: 2.0964229106903076
+Nearest neighbor-37: 45769
+distanceApproximate: 2.1721601486206055
+distanceTrue: 2.097005844116211
+Nearest neighbor-38: 17124
+distanceApproximate: 2.176194429397583
+distanceTrue: 2.098102569580078
+Nearest neighbor-39: 2255
+distanceApproximate: 2.1797943115234375
+distanceTrue: 2.1028785705566406
+Nearest neighbor-40: 28514
+distanceApproximate: 2.1808247566223145
+distanceTrue: 2.1040337085723877
+Nearest neighbor-41: 40603
+distanceApproximate: 2.181028366088867
+distanceTrue: 2.1040635108947754
+Nearest neighbor-42: 2115
+distanceApproximate: 2.184230089187622
+distanceTrue: 2.1059250831604004
+Nearest neighbor-43: 10724
+distanceApproximate: 2.184576988220215
+distanceTrue: 2.1068577766418457
+Nearest neighbor-44: 17981
+distanceApproximate: 2.190335750579834
+distanceTrue: 2.1083035469055176
+Nearest neighbor-45: 14036
+distanceApproximate: 2.1919443607330322
+distanceTrue: 2.111978769302368
+Nearest neighbor-46: 44937
+distanceApproximate: 2.1967577934265137
+distanceTrue: 2.113499641418457
+Nearest neighbor-47: 6444
+distanceApproximate: 2.1988883018493652
+distanceTrue: 2.1164965629577637
+Nearest neighbor-48: 11497
+distanceApproximate: 2.2006404399871826
+distanceTrue: 2.119297742843628
+Nearest neighbor-49: 19823
+distanceApproximate: 2.2084550857543945
+distanceTrue: 2.119422197341919
+Nearest neighbor-50: 3513
+distanceApproximate: 2.2108349800109863
+distanceTrue: 2.1268818378448486
+
+Query: 2
+Nearest neighbor-1: 48085
+distanceApproximate: 1.339603066444397
+distanceTrue: 1.339603066444397
+Nearest neighbor-2: 35901
+distanceApproximate: 1.4231626987457275
+distanceTrue: 1.4231626987457275
+Nearest neighbor-3: 11818
+distanceApproximate: 1.4649195671081543
+distanceTrue: 1.4649195671081543
+Nearest neighbor-4: 6834
+distanceApproximate: 1.5255783796310425
+distanceTrue: 1.5255783796310425
+Nearest neighbor-5: 41152
+distanceApproximate: 1.7572420835494995
+distanceTrue: 1.7572420835494995
+Nearest neighbor-6: 42530
+distanceApproximate: 1.761409878730774
+distanceTrue: 1.7614099979400635
+Nearest neighbor-7: 7203
+distanceApproximate: 1.7698183059692383
+distanceTrue: 1.7698183059692383
+Nearest neighbor-8: 1244
+distanceApproximate: 1.7700914144515991
+distanceTrue: 1.7700914144515991
+Nearest neighbor-9: 35646
+distanceApproximate: 1.794166922569275
+distanceTrue: 1.794166922569275
+Nearest neighbor-10: 38453
+distanceApproximate: 1.8078618049621582
+distanceTrue: 1.8078618049621582
+Nearest neighbor-11: 223
+distanceApproximate: 1.831397533416748
+distanceTrue: 1.831397533416748
+Nearest neighbor-12: 18335
+distanceApproximate: 1.858917474746704
+distanceTrue: 1.858917474746704
+Nearest neighbor-13: 45062
+distanceApproximate: 1.8717577457427979
+distanceTrue: 1.8717578649520874
+Nearest neighbor-14: 47315
+distanceApproximate: 1.8719346523284912
+distanceTrue: 1.8719346523284912
+Nearest neighbor-15: 14810
+distanceApproximate: 1.8987325429916382
+distanceTrue: 1.8987325429916382
+Nearest neighbor-16: 39744
+distanceApproximate: 1.9030393362045288
+distanceTrue: 1.9030393362045288
+Nearest neighbor-17: 42448
+distanceApproximate: 1.9047939777374268
+distanceTrue: 1.9047940969467163
+Nearest neighbor-18: 18851
+distanceApproximate: 1.9096803665161133
+distanceTrue: 1.9096803665161133
+Nearest neighbor-19: 38043
+distanceApproximate: 1.9189225435256958
+distanceTrue: 1.9189225435256958
+Nearest neighbor-20: 10080
+distanceApproximate: 1.9230681657791138
+distanceTrue: 1.9230680465698242
+Nearest neighbor-21: 21233
+distanceApproximate: 1.9446206092834473
+distanceTrue: 1.9446206092834473
+Nearest neighbor-22: 29470
+distanceApproximate: 1.9647765159606934
+distanceTrue: 1.9647765159606934
+Nearest neighbor-23: 18776
+distanceApproximate: 1.9672139883041382
+distanceTrue: 1.9672138690948486
+Nearest neighbor-24: 29295
+distanceApproximate: 1.9674270153045654
+distanceTrue: 1.9674270153045654
+Nearest neighbor-25: 16578
+distanceApproximate: 1.9674270153045654
+distanceTrue: 1.9674270153045654
+Nearest neighbor-26: 37537
+distanceApproximate: 1.9682605266571045
+distanceTrue: 1.968260407447815
+Nearest neighbor-27: 44905
+distanceApproximate: 1.9820528030395508
+distanceTrue: 1.9820528030395508
+Nearest neighbor-28: 36351
+distanceApproximate: 2.0100157260894775
+distanceTrue: 2.0100157260894775
+Nearest neighbor-29: 6550
+distanceApproximate: 2.0143826007843018
+distanceTrue: 2.0143826007843018
+Nearest neighbor-30: 49198
+distanceApproximate: 2.023895263671875
+distanceTrue: 2.023895263671875
+Nearest neighbor-31: 29896
+distanceApproximate: 2.0240445137023926
+distanceTrue: 2.0240445137023926
+Nearest neighbor-32: 38104
+distanceApproximate: 2.0264289379119873
+distanceTrue: 2.0264289379119873
+Nearest neighbor-33: 48486
+distanceApproximate: 2.0302734375
+distanceTrue: 2.0302734375
+Nearest neighbor-34: 41248
+distanceApproximate: 2.0383689403533936
+distanceTrue: 2.0383689403533936
+Nearest neighbor-35: 916
+distanceApproximate: 2.044654130935669
+distanceTrue: 2.044654130935669
+Nearest neighbor-36: 18613
+distanceApproximate: 2.0535545349121094
+distanceTrue: 2.0535545349121094
+Nearest neighbor-37: 20401
+distanceApproximate: 2.0589821338653564
+distanceTrue: 2.0589821338653564
+Nearest neighbor-38: 5434
+distanceApproximate: 2.0607669353485107
+distanceTrue: 2.0607669353485107
+Nearest neighbor-39: 19800
+distanceApproximate: 2.061302423477173
+distanceTrue: 2.061302423477173
+Nearest neighbor-40: 14331
+distanceApproximate: 2.0632033348083496
+distanceTrue: 2.0632033348083496
+Nearest neighbor-41: 26381
+distanceApproximate: 2.070256233215332
+distanceTrue: 2.070256233215332
+Nearest neighbor-42: 5384
+distanceApproximate: 2.0720841884613037
+distanceTrue: 2.0720841884613037
+Nearest neighbor-43: 49728
+distanceApproximate: 2.0762805938720703
+distanceTrue: 2.0762805938720703
+Nearest neighbor-44: 39475
+distanceApproximate: 2.0767550468444824
+distanceTrue: 2.0767550468444824
+Nearest neighbor-45: 26029
+distanceApproximate: 2.0784292221069336
+distanceTrue: 2.0784292221069336
+Nearest neighbor-46: 43428
+distanceApproximate: 2.080357789993286
+distanceTrue: 2.080357789993286
+Nearest neighbor-47: 36158
+distanceApproximate: 2.0924863815307617
+distanceTrue: 2.081210136413574
+Nearest neighbor-48: 19575
+distanceApproximate: 2.097893238067627
+distanceTrue: 2.081210136413574
+Nearest neighbor-49: 32279
+distanceApproximate: 2.102039337158203
+distanceTrue: 2.0842971801757812
+Nearest neighbor-50: 43852
+distanceApproximate: 2.1023108959198
+distanceTrue: 2.085242509841919
+
+Query: 3
+Nearest neighbor-1: 48085
+distanceApproximate: 1.334354043006897
+distanceTrue: 1.334354043006897
+Nearest neighbor-2: 35901
+distanceApproximate: 1.4329102039337158
+distanceTrue: 1.4329100847244263
+Nearest neighbor-3: 11818
+distanceApproximate: 1.5032522678375244
+distanceTrue: 1.5032522678375244
+Nearest neighbor-4: 6834
+distanceApproximate: 1.5302566289901733
+distanceTrue: 1.5302566289901733
+Nearest neighbor-5: 7203
+distanceApproximate: 1.7462615966796875
+distanceTrue: 1.746261715888977
+Nearest neighbor-6: 38453
+distanceApproximate: 1.75784170627594
+distanceTrue: 1.7578415870666504
+Nearest neighbor-7: 1244
+distanceApproximate: 1.7784879207611084
+distanceTrue: 1.7784879207611084
+Nearest neighbor-8: 45062
+distanceApproximate: 1.7931114435195923
+distanceTrue: 1.7931114435195923
+Nearest neighbor-9: 42530
+distanceApproximate: 1.8262810707092285
+distanceTrue: 1.826280951499939
+Nearest neighbor-10: 42448
+distanceApproximate: 1.8517109155654907
+distanceTrue: 1.8517107963562012
+Nearest neighbor-11: 14810
+distanceApproximate: 1.8889883756637573
+distanceTrue: 1.8889883756637573
+Nearest neighbor-12: 39744
+distanceApproximate: 1.8924769163131714
+distanceTrue: 1.8924769163131714
+Nearest neighbor-13: 18335
+distanceApproximate: 1.8981093168258667
+distanceTrue: 1.8981093168258667
+Nearest neighbor-14: 10080
+distanceApproximate: 1.8982149362564087
+distanceTrue: 1.8982149362564087
+Nearest neighbor-15: 38043
+distanceApproximate: 1.8987699747085571
+distanceTrue: 1.8987699747085571
+Nearest neighbor-16: 35646
+distanceApproximate: 1.9036579132080078
+distanceTrue: 1.9036579132080078
+Nearest neighbor-17: 47315
+distanceApproximate: 1.916266918182373
+distanceTrue: 1.916266918182373
+Nearest neighbor-18: 29470
+distanceApproximate: 1.936004877090454
+distanceTrue: 1.936004877090454
+Nearest neighbor-19: 223
+distanceApproximate: 1.937261700630188
+distanceTrue: 1.9372618198394775
+Nearest neighbor-20: 21233
+distanceApproximate: 1.9461157321929932
+distanceTrue: 1.9461157321929932
+Nearest neighbor-21: 14331
+distanceApproximate: 1.9574050903320312
+distanceTrue: 1.9574050903320312
+Nearest neighbor-22: 26381
+distanceApproximate: 1.961357831954956
+distanceTrue: 1.9613579511642456
+Nearest neighbor-23: 19800
+distanceApproximate: 1.9703367948532104
+distanceTrue: 1.9703367948532104
+Nearest neighbor-24: 5434
+distanceApproximate: 1.9734747409820557
+distanceTrue: 1.9734747409820557
+Nearest neighbor-25: 41248
+distanceApproximate: 1.978788137435913
+distanceTrue: 1.978788137435913
+Nearest neighbor-26: 18776
+distanceApproximate: 1.9869533777236938
+distanceTrue: 1.9869532585144043
+Nearest neighbor-27: 43183
+distanceApproximate: 1.9987218379974365
+distanceTrue: 1.9987218379974365
+Nearest neighbor-28: 41152
+distanceApproximate: 2.0037200450897217
+distanceTrue: 2.0037200450897217
+Nearest neighbor-29: 37537
+distanceApproximate: 2.0055253505706787
+distanceTrue: 2.0055253505706787
+Nearest neighbor-30: 18613
+distanceApproximate: 2.010956287384033
+distanceTrue: 2.010956287384033
+Nearest neighbor-31: 6550
+distanceApproximate: 2.011601209640503
+distanceTrue: 2.011601209640503
+Nearest neighbor-32: 45892
+distanceApproximate: 2.023348331451416
+distanceTrue: 2.023348331451416
+Nearest neighbor-33: 27436
+distanceApproximate: 2.024850606918335
+distanceTrue: 2.024850606918335
+Nearest neighbor-34: 38104
+distanceApproximate: 2.0249757766723633
+distanceTrue: 2.0249757766723633
+Nearest neighbor-35: 18851
+distanceApproximate: 2.026777744293213
+distanceTrue: 2.026777744293213
+Nearest neighbor-36: 48486
+distanceApproximate: 2.044349193572998
+distanceTrue: 2.044349193572998
+Nearest neighbor-37: 41794
+distanceApproximate: 2.0462076663970947
+distanceTrue: 2.0462076663970947
+Nearest neighbor-38: 33053
+distanceApproximate: 2.0469982624053955
+distanceTrue: 2.0469982624053955
+Nearest neighbor-39: 39475
+distanceApproximate: 2.056856632232666
+distanceTrue: 2.056856393814087
+Nearest neighbor-40: 36629
+distanceApproximate: 2.05806565284729
+distanceTrue: 2.05806565284729
+Nearest neighbor-41: 45502
+distanceApproximate: 2.070646047592163
+distanceTrue: 2.070646047592163
+Nearest neighbor-42: 29896
+distanceApproximate: 2.0712015628814697
+distanceTrue: 2.0712013244628906
+Nearest neighbor-43: 26056
+distanceApproximate: 2.072894811630249
+distanceTrue: 2.072894811630249
+Nearest neighbor-44: 21376
+distanceApproximate: 2.0745153427124023
+distanceTrue: 2.0745153427124023
+Nearest neighbor-45: 48700
+distanceApproximate: 2.091935396194458
+distanceTrue: 2.091935634613037
+Nearest neighbor-46: 37357
+distanceApproximate: 2.0958240032196045
+distanceTrue: 2.0958240032196045
+Nearest neighbor-47: 5217
+distanceApproximate: 2.095825672149658
+distanceTrue: 2.0958259105682373
+Nearest neighbor-48: 16578
+distanceApproximate: 2.0993361473083496
+distanceTrue: 2.0993361473083496
+Nearest neighbor-49: 29295
+distanceApproximate: 2.0993361473083496
+distanceTrue: 2.0993361473083496
+Nearest neighbor-50: 35400
+distanceApproximate: 2.101003646850586
+distanceTrue: 2.101003646850586
+
+Query: 4
+Nearest neighbor-1: 8529
+distanceApproximate: 0.6391887068748474
+distanceTrue: 0.6391886472702026
+Nearest neighbor-2: 20069
+distanceApproximate: 0.642061710357666
+distanceTrue: 0.642061710357666
+Nearest neighbor-3: 30081
+distanceApproximate: 0.6597519516944885
+distanceTrue: 0.6597519516944885
+Nearest neighbor-4: 44938
+distanceApproximate: 0.674849271774292
+distanceTrue: 0.674849271774292
+Nearest neighbor-5: 36656
+distanceApproximate: 0.7503389120101929
+distanceTrue: 0.7503389120101929
+Nearest neighbor-6: 17775
+distanceApproximate: 0.7792059779167175
+distanceTrue: 0.7792059779167175
+Nearest neighbor-7: 37973
+distanceApproximate: 0.7835433483123779
+distanceTrue: 0.7835433483123779
+Nearest neighbor-8: 26679
+distanceApproximate: 0.7893584966659546
+distanceTrue: 0.7893584966659546
+Nearest neighbor-9: 11475
+distanceApproximate: 0.8531998991966248
+distanceTrue: 0.8531998991966248
+Nearest neighbor-10: 42569
+distanceApproximate: 0.8846872448921204
+distanceTrue: 0.8846872448921204
+Nearest neighbor-11: 34440
+distanceApproximate: 0.9563282132148743
+distanceTrue: 0.9563282132148743
+Nearest neighbor-12: 11601
+distanceApproximate: 0.9802836179733276
+distanceTrue: 0.9802836775779724
+Nearest neighbor-13: 49024
+distanceApproximate: 1.054840087890625
+distanceTrue: 1.054840087890625
+Nearest neighbor-14: 34357
+distanceApproximate: 1.054840087890625
+distanceTrue: 1.054840087890625
+Nearest neighbor-15: 10297
+distanceApproximate: 1.1023836135864258
+distanceTrue: 1.1023834943771362
+Nearest neighbor-16: 22585
+distanceApproximate: 1.169318437576294
+distanceTrue: 1.169318437576294
+Nearest neighbor-17: 17179
+distanceApproximate: 1.215434193611145
+distanceTrue: 1.215434193611145
+Nearest neighbor-18: 41512
+distanceApproximate: 1.215434193611145
+distanceTrue: 1.215434193611145
+Nearest neighbor-19: 12744
+distanceApproximate: 1.2392359972000122
+distanceTrue: 1.2392359972000122
+Nearest neighbor-20: 38211
+distanceApproximate: 1.2483164072036743
+distanceTrue: 1.2483164072036743
+Nearest neighbor-21: 36601
+distanceApproximate: 1.274983525276184
+distanceTrue: 1.274983525276184
+Nearest neighbor-22: 37903
+distanceApproximate: 1.3544390201568604
+distanceTrue: 1.3544390201568604
+Nearest neighbor-23: 34059
+distanceApproximate: 1.3600236177444458
+distanceTrue: 1.3600236177444458
+Nearest neighbor-24: 40855
+distanceApproximate: 1.3708187341690063
+distanceTrue: 1.3708187341690063
+Nearest neighbor-25: 32282
+distanceApproximate: 1.3828340768814087
+distanceTrue: 1.3828340768814087
+Nearest neighbor-26: 28167
+distanceApproximate: 1.3828340768814087
+distanceTrue: 1.3828340768814087
+Nearest neighbor-27: 38216
+distanceApproximate: 1.383054256439209
+distanceTrue: 1.383054256439209
+Nearest neighbor-28: 46170
+distanceApproximate: 1.4489516019821167
+distanceTrue: 1.4489516019821167
+Nearest neighbor-29: 15783
+distanceApproximate: 1.4939180612564087
+distanceTrue: 1.4939181804656982
+Nearest neighbor-30: 47181
+distanceApproximate: 1.5010669231414795
+distanceTrue: 1.5010669231414795
+Nearest neighbor-31: 3777
+distanceApproximate: 1.5329937934875488
+distanceTrue: 1.5329936742782593
+Nearest neighbor-32: 17363
+distanceApproximate: 1.6700689792633057
+distanceTrue: 1.6700689792633057
+Nearest neighbor-33: 17330
+distanceApproximate: 1.6700689792633057
+distanceTrue: 1.6700689792633057
+Nearest neighbor-34: 16947
+distanceApproximate: 1.671317219734192
+distanceTrue: 1.671317219734192
+Nearest neighbor-35: 15704
+distanceApproximate: 1.6778284311294556
+distanceTrue: 1.6778284311294556
+Nearest neighbor-36: 21693
+distanceApproximate: 1.7042983770370483
+distanceTrue: 1.7042983770370483
+Nearest neighbor-37: 36575
+distanceApproximate: 1.71989107131958
+distanceTrue: 1.7198911905288696
+Nearest neighbor-38: 24620
+distanceApproximate: 1.7327831983566284
+distanceTrue: 1.7327831983566284
+Nearest neighbor-39: 29143
+distanceApproximate: 1.7444325685501099
+distanceTrue: 1.7444326877593994
+Nearest neighbor-40: 27390
+distanceApproximate: 1.7501016855239868
+distanceTrue: 1.7501016855239868
+Nearest neighbor-41: 20055
+distanceApproximate: 1.7519683837890625
+distanceTrue: 1.7519683837890625
+Nearest neighbor-42: 48694
+distanceApproximate: 1.7623692750930786
+distanceTrue: 1.7623692750930786
+Nearest neighbor-43: 3996
+distanceApproximate: 1.7721278667449951
+distanceTrue: 1.7721278667449951
+Nearest neighbor-44: 15916
+distanceApproximate: 1.7822986841201782
+distanceTrue: 1.7822986841201782
+Nearest neighbor-45: 43464
+distanceApproximate: 1.8017685413360596
+distanceTrue: 1.8017685413360596
+Nearest neighbor-46: 15768
+distanceApproximate: 1.8183414936065674
+distanceTrue: 1.8183413743972778
+Nearest neighbor-47: 25781
+distanceApproximate: 1.8260462284088135
+distanceTrue: 1.8260462284088135
+Nearest neighbor-48: 47424
+distanceApproximate: 1.8262051343917847
+distanceTrue: 1.8262052536010742
+Nearest neighbor-49: 528
+distanceApproximate: 1.8262051343917847
+distanceTrue: 1.8262052536010742
+Nearest neighbor-50: 44932
+distanceApproximate: 1.8371193408966064
+distanceTrue: 1.8371193408966064
+
+Query: 5
+Nearest neighbor-1: 27392
+distanceApproximate: 0.5702233910560608
+distanceTrue: 0.5702233910560608
+Nearest neighbor-2: 43464
+distanceApproximate: 0.8873171806335449
+distanceTrue: 0.8873171806335449
+Nearest neighbor-3: 36988
+distanceApproximate: 0.9154264330863953
+distanceTrue: 0.9154264330863953
+Nearest neighbor-4: 24928
+distanceApproximate: 0.9505097270011902
+distanceTrue: 0.9505097270011902
+Nearest neighbor-5: 25772
+distanceApproximate: 0.9553374648094177
+distanceTrue: 0.9553374648094177
+Nearest neighbor-6: 26104
+distanceApproximate: 0.9873011708259583
+distanceTrue: 0.987301230430603
+Nearest neighbor-7: 1233
+distanceApproximate: 0.9988973736763
+distanceTrue: 0.9988973736763
+Nearest neighbor-8: 15339
+distanceApproximate: 1.0088006258010864
+distanceTrue: 1.0088006258010864
+Nearest neighbor-9: 28767
+distanceApproximate: 1.010553240776062
+distanceTrue: 1.010553240776062
+Nearest neighbor-10: 13822
+distanceApproximate: 1.012852668762207
+distanceTrue: 1.012852668762207
+Nearest neighbor-11: 44127
+distanceApproximate: 1.0145204067230225
+distanceTrue: 1.0145204067230225
+Nearest neighbor-12: 28237
+distanceApproximate: 1.0267854928970337
+distanceTrue: 1.0267854928970337
+Nearest neighbor-13: 22914
+distanceApproximate: 1.029221534729004
+distanceTrue: 1.029221534729004
+Nearest neighbor-14: 36961
+distanceApproximate: 1.0389866828918457
+distanceTrue: 1.0389866828918457
+Nearest neighbor-15: 45903
+distanceApproximate: 1.0506960153579712
+distanceTrue: 1.0506960153579712
+Nearest neighbor-16: 38691
+distanceApproximate: 1.0663853883743286
+distanceTrue: 1.0663853883743286
+Nearest neighbor-17: 4153
+distanceApproximate: 1.0692453384399414
+distanceTrue: 1.0692453384399414
+Nearest neighbor-18: 2529
+distanceApproximate: 1.0884487628936768
+distanceTrue: 1.0884487628936768
+Nearest neighbor-19: 21486
+distanceApproximate: 1.0884487628936768
+distanceTrue: 1.0884487628936768
+Nearest neighbor-20: 1348
+distanceApproximate: 1.09455144405365
+distanceTrue: 1.09455144405365
+Nearest neighbor-21: 5785
+distanceApproximate: 1.1001302003860474
+distanceTrue: 1.1001302003860474
+Nearest neighbor-22: 25578
+distanceApproximate: 1.1030337810516357
+distanceTrue: 1.1030337810516357
+Nearest neighbor-23: 45847
+distanceApproximate: 1.1032823324203491
+distanceTrue: 1.1032823324203491
+Nearest neighbor-24: 48053
+distanceApproximate: 1.1049373149871826
+distanceTrue: 1.1049373149871826
+Nearest neighbor-25: 19113
+distanceApproximate: 1.1244667768478394
+distanceTrue: 1.1244667768478394
+Nearest neighbor-26: 39696
+distanceApproximate: 1.1349729299545288
+distanceTrue: 1.1349729299545288
+Nearest neighbor-27: 16266
+distanceApproximate: 1.141659140586853
+distanceTrue: 1.141659140586853
+Nearest neighbor-28: 31817
+distanceApproximate: 1.141964077949524
+distanceTrue: 1.141964077949524
+Nearest neighbor-29: 2653
+distanceApproximate: 1.1534724235534668
+distanceTrue: 1.1534725427627563
+Nearest neighbor-30: 37259
+distanceApproximate: 1.175973653793335
+distanceTrue: 1.175973653793335
+Nearest neighbor-31: 8870
+distanceApproximate: 1.187615990638733
+distanceTrue: 1.187615990638733
+Nearest neighbor-32: 44521
+distanceApproximate: 1.1883344650268555
+distanceTrue: 1.1883344650268555
+Nearest neighbor-33: 49617
+distanceApproximate: 1.190673828125
+distanceTrue: 1.190673828125
+Nearest neighbor-34: 25509
+distanceApproximate: 1.1923301219940186
+distanceTrue: 1.1923301219940186
+Nearest neighbor-35: 3999
+distanceApproximate: 1.2135096788406372
+distanceTrue: 1.2135097980499268
+Nearest neighbor-36: 58
+distanceApproximate: 1.2204362154006958
+distanceTrue: 1.2204362154006958
+Nearest neighbor-37: 34952
+distanceApproximate: 1.2225651741027832
+distanceTrue: 1.2225651741027832
+Nearest neighbor-38: 23024
+distanceApproximate: 1.2286441326141357
+distanceTrue: 1.2286441326141357
+Nearest neighbor-39: 16399
+distanceApproximate: 1.240189790725708
+distanceTrue: 1.240189790725708
+Nearest neighbor-40: 20844
+distanceApproximate: 1.2481259107589722
+distanceTrue: 1.2481259107589722
+Nearest neighbor-41: 18387
+distanceApproximate: 1.2541168928146362
+distanceTrue: 1.2541168928146362
+Nearest neighbor-42: 32711
+distanceApproximate: 1.2589457035064697
+distanceTrue: 1.2589457035064697
+Nearest neighbor-43: 19296
+distanceApproximate: 1.262503743171692
+distanceTrue: 1.262503743171692
+Nearest neighbor-44: 49503
+distanceApproximate: 1.2823090553283691
+distanceTrue: 1.2823090553283691
+Nearest neighbor-45: 11042
+distanceApproximate: 1.283870816230774
+distanceTrue: 1.283870816230774
+Nearest neighbor-46: 14842
+distanceApproximate: 1.283870816230774
+distanceTrue: 1.283870816230774
+Nearest neighbor-47: 13185
+distanceApproximate: 1.2885066270828247
+distanceTrue: 1.2885066270828247
+Nearest neighbor-48: 8018
+distanceApproximate: 1.2946412563323975
+distanceTrue: 1.2946412563323975
+Nearest neighbor-49: 19321
+distanceApproximate: 1.3123608827590942
+distanceTrue: 1.3123608827590942
+Nearest neighbor-50: 33066
+distanceApproximate: 1.3126919269561768
+distanceTrue: 1.3126919269561768
+
+Query: 6
+Nearest neighbor-1: 17344
+distanceApproximate: 0.6812998652458191
+distanceTrue: 0.6812998652458191
+Nearest neighbor-2: 45291
+distanceApproximate: 0.7404479384422302
+distanceTrue: 0.7404479384422302
+Nearest neighbor-3: 40435
+distanceApproximate: 0.7597902417182922
+distanceTrue: 0.7597902417182922
+Nearest neighbor-4: 23780
+distanceApproximate: 0.7920225858688354
+distanceTrue: 0.7920226454734802
+Nearest neighbor-5: 10000
+distanceApproximate: 0.7920949459075928
+distanceTrue: 0.7920949459075928
+Nearest neighbor-6: 22137
+distanceApproximate: 0.7960665822029114
+distanceTrue: 0.7960665822029114
+Nearest neighbor-7: 41789
+distanceApproximate: 0.8059651851654053
+distanceTrue: 0.8059651851654053
+Nearest neighbor-8: 27076
+distanceApproximate: 0.8067716360092163
+distanceTrue: 0.8067716360092163
+Nearest neighbor-9: 28936
+distanceApproximate: 0.8284282088279724
+distanceTrue: 0.8284282088279724
+Nearest neighbor-10: 40994
+distanceApproximate: 0.8374947905540466
+distanceTrue: 0.831558108329773
+Nearest neighbor-11: 44592
+distanceApproximate: 0.844826877117157
+distanceTrue: 0.8374947905540466
+Nearest neighbor-12: 38239
+distanceApproximate: 0.8457149863243103
+distanceTrue: 0.8402372002601624
+Nearest neighbor-13: 41285
+distanceApproximate: 0.8560768365859985
+distanceTrue: 0.844826877117157
+Nearest neighbor-14: 14266
+distanceApproximate: 0.8680018782615662
+distanceTrue: 0.8457149863243103
+Nearest neighbor-15: 35791
+distanceApproximate: 0.8689268231391907
+distanceTrue: 0.8560768365859985
+Nearest neighbor-16: 34695
+distanceApproximate: 0.877266526222229
+distanceTrue: 0.8669005036354065
+Nearest neighbor-17: 20885
+distanceApproximate: 0.8909761309623718
+distanceTrue: 0.8680018782615662
+Nearest neighbor-18: 45670
+distanceApproximate: 0.8910085558891296
+distanceTrue: 0.8689268231391907
+Nearest neighbor-19: 17295
+distanceApproximate: 0.8912417888641357
+distanceTrue: 0.8772665858268738
+Nearest neighbor-20: 21409
+distanceApproximate: 0.8963329195976257
+distanceTrue: 0.8909761309623718
+Nearest neighbor-21: 17714
+distanceApproximate: 0.8975993990898132
+distanceTrue: 0.8910085558891296
+Nearest neighbor-22: 18288
+distanceApproximate: 0.8983701467514038
+distanceTrue: 0.8912417888641357
+Nearest neighbor-23: 38179
+distanceApproximate: 0.9217780232429504
+distanceTrue: 0.8963329195976257
+Nearest neighbor-24: 30458
+distanceApproximate: 0.9221951365470886
+distanceTrue: 0.8975993990898132
+Nearest neighbor-25: 43858
+distanceApproximate: 0.9256665706634521
+distanceTrue: 0.8983701467514038
+Nearest neighbor-26: 36568
+distanceApproximate: 0.9296408295631409
+distanceTrue: 0.9103313684463501
+Nearest neighbor-27: 37712
+distanceApproximate: 0.9593678116798401
+distanceTrue: 0.9217780232429504
+Nearest neighbor-28: 15760
+distanceApproximate: 0.9658080339431763
+distanceTrue: 0.9221951365470886
+Nearest neighbor-29: 39069
+distanceApproximate: 0.9770952463150024
+distanceTrue: 0.9256665706634521
+Nearest neighbor-30: 16216
+distanceApproximate: 0.9833924770355225
+distanceTrue: 0.9296408295631409
+Nearest neighbor-31: 16412
+distanceApproximate: 0.9833924770355225
+distanceTrue: 0.9475693106651306
+Nearest neighbor-32: 2427
+distanceApproximate: 0.9833924770355225
+distanceTrue: 0.9544913172721863
+Nearest neighbor-33: 36043
+distanceApproximate: 0.9833924770355225
+distanceTrue: 0.9593678116798401
+Nearest neighbor-34: 47999
+distanceApproximate: 0.9897376298904419
+distanceTrue: 0.9594332575798035
+Nearest neighbor-35: 7133
+distanceApproximate: 1.0012761354446411
+distanceTrue: 0.9658079743385315
+Nearest neighbor-36: 1593
+distanceApproximate: 1.0092730522155762
+distanceTrue: 0.97446209192276
+Nearest neighbor-37: 10594
+distanceApproximate: 1.0092730522155762
+distanceTrue: 0.9770952463150024
+Nearest neighbor-38: 5298
+distanceApproximate: 1.0147504806518555
+distanceTrue: 0.9833924770355225
+Nearest neighbor-39: 8801
+distanceApproximate: 1.0160694122314453
+distanceTrue: 0.9833924770355225
+Nearest neighbor-40: 33137
+distanceApproximate: 1.0160694122314453
+distanceTrue: 0.9833924770355225
+Nearest neighbor-41: 20557
+distanceApproximate: 1.0288602113723755
+distanceTrue: 0.9833924770355225
+Nearest neighbor-42: 40373
+distanceApproximate: 1.038528323173523
+distanceTrue: 0.9897376298904419
+Nearest neighbor-43: 30844
+distanceApproximate: 1.0386016368865967
+distanceTrue: 0.9940240979194641
+Nearest neighbor-44: 20144
+distanceApproximate: 1.0400760173797607
+distanceTrue: 1.0012761354446411
+Nearest neighbor-45: 22178
+distanceApproximate: 1.0543901920318604
+distanceTrue: 1.0092730522155762
+Nearest neighbor-46: 21080
+distanceApproximate: 1.0848469734191895
+distanceTrue: 1.0092730522155762
+Nearest neighbor-47: 42985
+distanceApproximate: 1.0943889617919922
+distanceTrue: 1.0147504806518555
+Nearest neighbor-48: 21646
+distanceApproximate: 1.0960878133773804
+distanceTrue: 1.0160695314407349
+Nearest neighbor-49: 3914
+distanceApproximate: 1.1036128997802734
+distanceTrue: 1.0160695314407349
+Nearest neighbor-50: 8530
+distanceApproximate: 1.1094820499420166
+distanceTrue: 1.0288602113723755
+
+Query: 7
+Nearest neighbor-1: 22137
+distanceApproximate: 0.5187140107154846
+distanceTrue: 0.5187140107154846
+Nearest neighbor-2: 10000
+distanceApproximate: 0.5205680131912231
+distanceTrue: 0.5205680131912231
+Nearest neighbor-3: 20557
+distanceApproximate: 0.5213554501533508
+distanceTrue: 0.5213554501533508
+Nearest neighbor-4: 40994
+distanceApproximate: 0.5734463930130005
+distanceTrue: 0.5734463930130005
+Nearest neighbor-5: 44592
+distanceApproximate: 0.5787187814712524
+distanceTrue: 0.5787187814712524
+Nearest neighbor-6: 40435
+distanceApproximate: 0.5790519118309021
+distanceTrue: 0.5790519118309021
+Nearest neighbor-7: 17344
+distanceApproximate: 0.5860161781311035
+distanceTrue: 0.5860161781311035
+Nearest neighbor-8: 8530
+distanceApproximate: 0.6085764169692993
+distanceTrue: 0.6085764169692993
+Nearest neighbor-9: 18288
+distanceApproximate: 0.6097073554992676
+distanceTrue: 0.6097073554992676
+Nearest neighbor-10: 20885
+distanceApproximate: 0.6127399802207947
+distanceTrue: 0.6127399802207947
+Nearest neighbor-11: 47000
+distanceApproximate: 0.6689242124557495
+distanceTrue: 0.6689242124557495
+Nearest neighbor-12: 36622
+distanceApproximate: 0.7450549602508545
+distanceTrue: 0.7450549602508545
+Nearest neighbor-13: 17295
+distanceApproximate: 0.9403126239776611
+distanceTrue: 0.9403126239776611
+Nearest neighbor-14: 20144
+distanceApproximate: 0.9428070187568665
+distanceTrue: 0.9428070187568665
+Nearest neighbor-15: 2427
+distanceApproximate: 0.9867077469825745
+distanceTrue: 0.9867077469825745
+Nearest neighbor-16: 16412
+distanceApproximate: 0.9867077469825745
+distanceTrue: 0.9867077469825745
+Nearest neighbor-17: 36043
+distanceApproximate: 0.9867077469825745
+distanceTrue: 0.9867077469825745
+Nearest neighbor-18: 16216
+distanceApproximate: 0.9867077469825745
+distanceTrue: 0.9867077469825745
+Nearest neighbor-19: 28936
+distanceApproximate: 0.9991059303283691
+distanceTrue: 0.9991059303283691
+Nearest neighbor-20: 47999
+distanceApproximate: 1.0273064374923706
+distanceTrue: 1.0273064374923706
+Nearest neighbor-21: 33137
+distanceApproximate: 1.0507733821868896
+distanceTrue: 1.0507733821868896
+Nearest neighbor-22: 8801
+distanceApproximate: 1.0507733821868896
+distanceTrue: 1.0507733821868896
+Nearest neighbor-23: 26943
+distanceApproximate: 1.1090327501296997
+distanceTrue: 1.0672441720962524
+Nearest neighbor-24: 40373
+distanceApproximate: 1.1152921915054321
+distanceTrue: 1.1090327501296997
+Nearest neighbor-25: 35791
+distanceApproximate: 1.139975666999817
+distanceTrue: 1.1152921915054321
+Nearest neighbor-26: 27076
+distanceApproximate: 1.1476562023162842
+distanceTrue: 1.1184568405151367
+Nearest neighbor-27: 41789
+distanceApproximate: 1.1537113189697266
+distanceTrue: 1.139975666999817
+Nearest neighbor-28: 34695
+distanceApproximate: 1.1700701713562012
+distanceTrue: 1.1439929008483887
+Nearest neighbor-29: 45291
+distanceApproximate: 1.170257568359375
+distanceTrue: 1.1476563215255737
+Nearest neighbor-30: 19271
+distanceApproximate: 1.1717138290405273
+distanceTrue: 1.1537113189697266
+Nearest neighbor-31: 23780
+distanceApproximate: 1.1762468814849854
+distanceTrue: 1.155890703201294
+Nearest neighbor-32: 45670
+distanceApproximate: 1.196234107017517
+distanceTrue: 1.155890703201294
+Nearest neighbor-33: 17714
+distanceApproximate: 1.1985480785369873
+distanceTrue: 1.167536735534668
+Nearest neighbor-34: 7133
+distanceApproximate: 1.201892614364624
+distanceTrue: 1.1700702905654907
+Nearest neighbor-35: 42985
+distanceApproximate: 1.2061947584152222
+distanceTrue: 1.170257568359375
+Nearest neighbor-36: 43759
+distanceApproximate: 1.2124420404434204
+distanceTrue: 1.1703813076019287
+Nearest neighbor-37: 48365
+distanceApproximate: 1.2186113595962524
+distanceTrue: 1.1717138290405273
+Nearest neighbor-38: 41285
+distanceApproximate: 1.218909740447998
+distanceTrue: 1.174426555633545
+Nearest neighbor-39: 30844
+distanceApproximate: 1.22113037109375
+distanceTrue: 1.176247000694275
+Nearest neighbor-40: 43858
+distanceApproximate: 1.2266020774841309
+distanceTrue: 1.1836440563201904
+Nearest neighbor-41: 30458
+distanceApproximate: 1.2370504140853882
+distanceTrue: 1.195985198020935
+Nearest neighbor-42: 21409
+distanceApproximate: 1.2411351203918457
+distanceTrue: 1.196234107017517
+Nearest neighbor-43: 38239
+distanceApproximate: 1.249103307723999
+distanceTrue: 1.1985480785369873
+Nearest neighbor-44: 22178
+distanceApproximate: 1.2758865356445312
+distanceTrue: 1.2009485960006714
+Nearest neighbor-45: 38179
+distanceApproximate: 1.287858486175537
+distanceTrue: 1.2011812925338745
+Nearest neighbor-46: 42438
+distanceApproximate: 1.305862307548523
+distanceTrue: 1.201892614364624
+Nearest neighbor-47: 7302
+distanceApproximate: 1.3389679193496704
+distanceTrue: 1.2061947584152222
+Nearest neighbor-48: 14616
+distanceApproximate: 1.3399434089660645
+distanceTrue: 1.2068142890930176
+Nearest neighbor-49: 21080
+distanceApproximate: 1.3427613973617554
+distanceTrue: 1.2073376178741455
+Nearest neighbor-50: 23240
+distanceApproximate: 1.3524812459945679
+distanceTrue: 1.2124420404434204
+
+Query: 8
+Nearest neighbor-1: 39611
+distanceApproximate: 1.5665327310562134
+distanceTrue: 1.2697994709014893
+Nearest neighbor-2: 19984
+distanceApproximate: 1.5829362869262695
+distanceTrue: 1.2886325120925903
+Nearest neighbor-3: 28037
+distanceApproximate: 1.5884521007537842
+distanceTrue: 1.3521403074264526
+Nearest neighbor-4: 23852
+distanceApproximate: 1.5966293811798096
+distanceTrue: 1.436516523361206
+Nearest neighbor-5: 42274
+distanceApproximate: 1.599107027053833
+distanceTrue: 1.437927007675171
+Nearest neighbor-6: 4456
+distanceApproximate: 1.5996874570846558
+distanceTrue: 1.4491729736328125
+Nearest neighbor-7: 28794
+distanceApproximate: 1.603618860244751
+distanceTrue: 1.4521453380584717
+Nearest neighbor-8: 4293
+distanceApproximate: 1.631944179534912
+distanceTrue: 1.4544140100479126
+Nearest neighbor-9: 2379
+distanceApproximate: 1.631944179534912
+distanceTrue: 1.4570059776306152
+Nearest neighbor-10: 12237
+distanceApproximate: 1.6331651210784912
+distanceTrue: 1.4570059776306152
+Nearest neighbor-11: 41544
+distanceApproximate: 1.6374073028564453
+distanceTrue: 1.4612528085708618
+Nearest neighbor-12: 38812
+distanceApproximate: 1.6377649307250977
+distanceTrue: 1.4799286127090454
+Nearest neighbor-13: 47013
+distanceApproximate: 1.6387296915054321
+distanceTrue: 1.4815099239349365
+Nearest neighbor-14: 7833
+distanceApproximate: 1.6409364938735962
+distanceTrue: 1.4858593940734863
+Nearest neighbor-15: 13124
+distanceApproximate: 1.6413812637329102
+distanceTrue: 1.4871288537979126
+Nearest neighbor-16: 44340
+distanceApproximate: 1.641855239868164
+distanceTrue: 1.491208791732788
+Nearest neighbor-17: 33695
+distanceApproximate: 1.6572295427322388
+distanceTrue: 1.4952913522720337
+Nearest neighbor-18: 23319
+distanceApproximate: 1.6580551862716675
+distanceTrue: 1.4970954656600952
+Nearest neighbor-19: 39243
+distanceApproximate: 1.673970341682434
+distanceTrue: 1.4974510669708252
+Nearest neighbor-20: 18103
+distanceApproximate: 1.6747277975082397
+distanceTrue: 1.5060549974441528
+Nearest neighbor-21: 20397
+distanceApproximate: 1.6747277975082397
+distanceTrue: 1.5072728395462036
+Nearest neighbor-22: 3367
+distanceApproximate: 1.6747277975082397
+distanceTrue: 1.5122653245925903
+Nearest neighbor-23: 6837
+distanceApproximate: 1.6750887632369995
+distanceTrue: 1.512781023979187
+Nearest neighbor-24: 8721
+distanceApproximate: 1.6752982139587402
+distanceTrue: 1.522749900817871
+Nearest neighbor-25: 23416
+distanceApproximate: 1.6765152215957642
+distanceTrue: 1.5233629941940308
+Nearest neighbor-26: 13923
+distanceApproximate: 1.677716851234436
+distanceTrue: 1.524919867515564
+Nearest neighbor-27: 40603
+distanceApproximate: 1.682313084602356
+distanceTrue: 1.5308929681777954
+Nearest neighbor-28: 8596
+distanceApproximate: 1.6887798309326172
+distanceTrue: 1.5339090824127197
+Nearest neighbor-29: 49170
+distanceApproximate: 1.6892259120941162
+distanceTrue: 1.535858154296875
+Nearest neighbor-30: 35001
+distanceApproximate: 1.6946505308151245
+distanceTrue: 1.5425673723220825
+Nearest neighbor-31: 8527
+distanceApproximate: 1.6948045492172241
+distanceTrue: 1.54259192943573
+Nearest neighbor-32: 32041
+distanceApproximate: 1.6951779127120972
+distanceTrue: 1.5427378416061401
+Nearest neighbor-33: 48926
+distanceApproximate: 1.6961567401885986
+distanceTrue: 1.5432895421981812
+Nearest neighbor-34: 20639
+distanceApproximate: 1.6979331970214844
+distanceTrue: 1.5457621812820435
+Nearest neighbor-35: 13321
+distanceApproximate: 1.7000436782836914
+distanceTrue: 1.546394944190979
+Nearest neighbor-36: 30623
+distanceApproximate: 1.7002297639846802
+distanceTrue: 1.5484918355941772
+Nearest neighbor-37: 15722
+distanceApproximate: 1.7002897262573242
+distanceTrue: 1.549509882926941
+Nearest neighbor-38: 3520
+distanceApproximate: 1.7038148641586304
+distanceTrue: 1.5520373582839966
+Nearest neighbor-39: 19488
+distanceApproximate: 1.7048448324203491
+distanceTrue: 1.552422285079956
+Nearest neighbor-40: 17481
+distanceApproximate: 1.70907723903656
+distanceTrue: 1.552422285079956
+Nearest neighbor-41: 28109
+distanceApproximate: 1.7098017930984497
+distanceTrue: 1.552651286125183
+Nearest neighbor-42: 16351
+distanceApproximate: 1.709885597229004
+distanceTrue: 1.555505394935608
+Nearest neighbor-43: 35955
+distanceApproximate: 1.7104634046554565
+distanceTrue: 1.5590684413909912
+Nearest neighbor-44: 15971
+distanceApproximate: 1.7160500288009644
+distanceTrue: 1.5612884759902954
+Nearest neighbor-45: 6554
+distanceApproximate: 1.7161606550216675
+distanceTrue: 1.563660740852356
+Nearest neighbor-46: 48689
+distanceApproximate: 1.7231141328811646
+distanceTrue: 1.566148281097412
+Nearest neighbor-47: 21338
+distanceApproximate: 1.725212812423706
+distanceTrue: 1.5665326118469238
+Nearest neighbor-48: 19389
+distanceApproximate: 1.7275606393814087
+distanceTrue: 1.5669918060302734
+Nearest neighbor-49: 22056
+distanceApproximate: 1.7275606393814087
+distanceTrue: 1.5709984302520752
+Nearest neighbor-50: 143
+distanceApproximate: 1.728441834449768
+distanceTrue: 1.5745331048965454
+
+Query: 9
+Nearest neighbor-1: 4037
+distanceApproximate: 1.1888705492019653
+distanceTrue: 1.1888705492019653
+Nearest neighbor-2: 12514
+distanceApproximate: 1.9830176830291748
+distanceTrue: 1.9830178022384644
+Nearest neighbor-3: 41084
+distanceApproximate: 2.005957841873169
+distanceTrue: 2.005957841873169
+Nearest neighbor-4: 14403
+distanceApproximate: 2.008453369140625
+distanceTrue: 2.008453369140625
+Nearest neighbor-5: 46288
+distanceApproximate: 2.19368314743042
+distanceTrue: 2.19368314743042
+Nearest neighbor-6: 34660
+distanceApproximate: 2.2207834720611572
+distanceTrue: 2.2207834720611572
+Nearest neighbor-7: 2156
+distanceApproximate: 2.2888758182525635
+distanceTrue: 2.2888758182525635
+Nearest neighbor-8: 34900
+distanceApproximate: 2.351008176803589
+distanceTrue: 2.351008176803589
+Nearest neighbor-9: 22129
+distanceApproximate: 2.4433670043945312
+distanceTrue: 2.4433670043945312
+Nearest neighbor-10: 42423
+distanceApproximate: 2.4751663208007812
+distanceTrue: 2.4751663208007812
+Nearest neighbor-11: 40734
+distanceApproximate: 2.5510025024414062
+distanceTrue: 2.5510025024414062
+Nearest neighbor-12: 40033
+distanceApproximate: 2.556607723236084
+distanceTrue: 2.556607723236084
+Nearest neighbor-13: 18359
+distanceApproximate: 2.6263508796691895
+distanceTrue: 2.6263508796691895
+Nearest neighbor-14: 30360
+distanceApproximate: 2.643886089324951
+distanceTrue: 2.643886089324951
+Nearest neighbor-15: 16104
+distanceApproximate: 2.656318187713623
+distanceTrue: 2.656318187713623
+Nearest neighbor-16: 40740
+distanceApproximate: 2.662652015686035
+distanceTrue: 2.662652015686035
+Nearest neighbor-17: 13922
+distanceApproximate: 2.7205851078033447
+distanceTrue: 2.6977431774139404
+Nearest neighbor-18: 5652
+distanceApproximate: 2.7245888710021973
+distanceTrue: 2.7205851078033447
+Nearest neighbor-19: 23455
+distanceApproximate: 2.7668306827545166
+distanceTrue: 2.7214419841766357
+Nearest neighbor-20: 43890
+distanceApproximate: 2.7698888778686523
+distanceTrue: 2.7245888710021973
+Nearest neighbor-21: 4918
+distanceApproximate: 2.7707247734069824
+distanceTrue: 2.730123996734619
+Nearest neighbor-22: 11991
+distanceApproximate: 2.7708163261413574
+distanceTrue: 2.7430505752563477
+Nearest neighbor-23: 5111
+distanceApproximate: 2.772233486175537
+distanceTrue: 2.764988660812378
+Nearest neighbor-24: 31964
+distanceApproximate: 2.7736518383026123
+distanceTrue: 2.7668306827545166
+Nearest neighbor-25: 47010
+distanceApproximate: 2.7746670246124268
+distanceTrue: 2.7698891162872314
+Nearest neighbor-26: 28201
+distanceApproximate: 2.8217501640319824
+distanceTrue: 2.7707247734069824
+Nearest neighbor-27: 19248
+distanceApproximate: 2.8388071060180664
+distanceTrue: 2.7708163261413574
+Nearest neighbor-28: 40442
+distanceApproximate: 2.84436297416687
+distanceTrue: 2.772233486175537
+Nearest neighbor-29: 39128
+distanceApproximate: 2.849104404449463
+distanceTrue: 2.7736518383026123
+Nearest neighbor-30: 39524
+distanceApproximate: 2.8547403812408447
+distanceTrue: 2.7742972373962402
+Nearest neighbor-31: 41011
+distanceApproximate: 2.8612730503082275
+distanceTrue: 2.7746670246124268
+Nearest neighbor-32: 3859
+distanceApproximate: 2.863273859024048
+distanceTrue: 2.792297124862671
+Nearest neighbor-33: 33222
+distanceApproximate: 2.8652350902557373
+distanceTrue: 2.800471067428589
+Nearest neighbor-34: 45142
+distanceApproximate: 2.86629056930542
+distanceTrue: 2.8016881942749023
+Nearest neighbor-35: 8913
+distanceApproximate: 2.86629056930542
+distanceTrue: 2.8061749935150146
+Nearest neighbor-36: 16711
+distanceApproximate: 2.8670496940612793
+distanceTrue: 2.8090367317199707
+Nearest neighbor-37: 29125
+distanceApproximate: 2.8697831630706787
+distanceTrue: 2.8217501640319824
+Nearest neighbor-38: 38535
+distanceApproximate: 2.8706796169281006
+distanceTrue: 2.837362289428711
+Nearest neighbor-39: 21295
+distanceApproximate: 2.8792994022369385
+distanceTrue: 2.8388071060180664
+Nearest neighbor-40: 43195
+distanceApproximate: 2.8999745845794678
+distanceTrue: 2.84436297416687
+Nearest neighbor-41: 846
+distanceApproximate: 2.9088969230651855
+distanceTrue: 2.849104404449463
+Nearest neighbor-42: 14697
+distanceApproximate: 2.9351255893707275
+distanceTrue: 2.8537986278533936
+Nearest neighbor-43: 37297
+distanceApproximate: 2.936495780944824
+distanceTrue: 2.854740619659424
+Nearest neighbor-44: 11272
+distanceApproximate: 2.938446283340454
+distanceTrue: 2.857189178466797
+Nearest neighbor-45: 1846
+distanceApproximate: 2.938950300216675
+distanceTrue: 2.8612728118896484
+Nearest neighbor-46: 21279
+distanceApproximate: 2.940852403640747
+distanceTrue: 2.863273859024048
+Nearest neighbor-47: 38717
+distanceApproximate: 2.941540241241455
+distanceTrue: 2.8652350902557373
+Nearest neighbor-48: 10821
+distanceApproximate: 2.9477694034576416
+distanceTrue: 2.86629056930542
+Nearest neighbor-49: 45256
+distanceApproximate: 2.9501802921295166
+distanceTrue: 2.86629056930542
+Nearest neighbor-50: 12193
+distanceApproximate: 2.9503610134124756
+distanceTrue: 2.8670496940612793
+
+Query: 10
+Nearest neighbor-1: 46017
+distanceApproximate: 1.1493583917617798
+distanceTrue: 1.1493582725524902
+Nearest neighbor-2: 36937
+distanceApproximate: 1.1790887117385864
+distanceTrue: 1.1790887117385864
+Nearest neighbor-3: 33365
+distanceApproximate: 1.2345513105392456
+distanceTrue: 1.2345513105392456
+Nearest neighbor-4: 24118
+distanceApproximate: 1.2372053861618042
+distanceTrue: 1.2372053861618042
+Nearest neighbor-5: 47590
+distanceApproximate: 1.2435468435287476
+distanceTrue: 1.2435468435287476
+Nearest neighbor-6: 10508
+distanceApproximate: 1.285908579826355
+distanceTrue: 1.285908579826355
+Nearest neighbor-7: 9752
+distanceApproximate: 1.2982407808303833
+distanceTrue: 1.2982407808303833
+Nearest neighbor-8: 33917
+distanceApproximate: 1.3099275827407837
+distanceTrue: 1.3099274635314941
+Nearest neighbor-9: 33192
+distanceApproximate: 1.311766505241394
+distanceTrue: 1.311766505241394
+Nearest neighbor-10: 31985
+distanceApproximate: 1.3162873983383179
+distanceTrue: 1.3162872791290283
+Nearest neighbor-11: 39531
+distanceApproximate: 1.3181325197219849
+distanceTrue: 1.3181326389312744
+Nearest neighbor-12: 2966
+distanceApproximate: 1.3255772590637207
+distanceTrue: 1.3255772590637207
+Nearest neighbor-13: 29016
+distanceApproximate: 1.3257763385772705
+distanceTrue: 1.3257763385772705
+Nearest neighbor-14: 49135
+distanceApproximate: 1.3315199613571167
+distanceTrue: 1.3315199613571167
+Nearest neighbor-15: 23465
+distanceApproximate: 1.35153329372406
+distanceTrue: 1.35153329372406
+Nearest neighbor-16: 8175
+distanceApproximate: 1.3581428527832031
+distanceTrue: 1.3581427335739136
+Nearest neighbor-17: 14368
+distanceApproximate: 1.3700939416885376
+distanceTrue: 1.3700939416885376
+Nearest neighbor-18: 15201
+distanceApproximate: 1.3710131645202637
+distanceTrue: 1.3710131645202637
+Nearest neighbor-19: 20145
+distanceApproximate: 1.3711838722229004
+distanceTrue: 1.3711838722229004
+Nearest neighbor-20: 42767
+distanceApproximate: 1.3814349174499512
+distanceTrue: 1.3814349174499512
+Nearest neighbor-21: 40808
+distanceApproximate: 1.3840487003326416
+distanceTrue: 1.3840488195419312
+Nearest neighbor-22: 3489
+distanceApproximate: 1.390856385231018
+distanceTrue: 1.3908565044403076
+Nearest neighbor-23: 13733
+distanceApproximate: 1.3927091360092163
+distanceTrue: 1.3927091360092163
+Nearest neighbor-24: 42350
+distanceApproximate: 1.3997901678085327
+distanceTrue: 1.3997900485992432
+Nearest neighbor-25: 39521
+distanceApproximate: 1.408302903175354
+distanceTrue: 1.408302903175354
+Nearest neighbor-26: 32418
+distanceApproximate: 1.4097682237625122
+distanceTrue: 1.4097682237625122
+Nearest neighbor-27: 15293
+distanceApproximate: 1.417086124420166
+distanceTrue: 1.417086124420166
+Nearest neighbor-28: 20971
+distanceApproximate: 1.4200100898742676
+distanceTrue: 1.4200100898742676
+Nearest neighbor-29: 23415
+distanceApproximate: 1.4200695753097534
+distanceTrue: 1.4200695753097534
+Nearest neighbor-30: 26528
+distanceApproximate: 1.4333142042160034
+distanceTrue: 1.4333142042160034
+Nearest neighbor-31: 22554
+distanceApproximate: 1.4371849298477173
+distanceTrue: 1.4371850490570068
+Nearest neighbor-32: 28737
+distanceApproximate: 1.438382863998413
+distanceTrue: 1.438382863998413
+Nearest neighbor-33: 6322
+distanceApproximate: 1.4406366348266602
+distanceTrue: 1.4406366348266602
+Nearest neighbor-34: 45222
+distanceApproximate: 1.4463506937026978
+distanceTrue: 1.4463506937026978
+Nearest neighbor-35: 47497
+distanceApproximate: 1.4514334201812744
+distanceTrue: 1.4514334201812744
+Nearest neighbor-36: 22796
+distanceApproximate: 1.4606391191482544
+distanceTrue: 1.4606391191482544
+Nearest neighbor-37: 39833
+distanceApproximate: 1.4632952213287354
+distanceTrue: 1.4632952213287354
+Nearest neighbor-38: 8835
+distanceApproximate: 1.4665617942810059
+distanceTrue: 1.4665617942810059
+Nearest neighbor-39: 7882
+distanceApproximate: 1.4747540950775146
+distanceTrue: 1.4747540950775146
+Nearest neighbor-40: 31282
+distanceApproximate: 1.4786756038665771
+distanceTrue: 1.4786756038665771
+Nearest neighbor-41: 25707
+distanceApproximate: 1.4834481477737427
+distanceTrue: 1.4834481477737427
+Nearest neighbor-42: 2724
+distanceApproximate: 1.487051010131836
+distanceTrue: 1.487051010131836
+Nearest neighbor-43: 7307
+distanceApproximate: 1.489152193069458
+distanceTrue: 1.489152193069458
+Nearest neighbor-44: 19379
+distanceApproximate: 1.4906457662582397
+distanceTrue: 1.4906457662582397
+Nearest neighbor-45: 32551
+distanceApproximate: 1.4943927526474
+distanceTrue: 1.4943927526474
+Nearest neighbor-46: 5867
+distanceApproximate: 1.4950248003005981
+distanceTrue: 1.4950248003005981
+Nearest neighbor-47: 40109
+distanceApproximate: 1.4978300333023071
+distanceTrue: 1.4978300333023071
+Nearest neighbor-48: 37175
+distanceApproximate: 1.5100605487823486
+distanceTrue: 1.5100605487823486
+Nearest neighbor-49: 32579
+distanceApproximate: 1.5107762813568115
+distanceTrue: 1.5107762813568115
+Nearest neighbor-50: 26165
+distanceApproximate: 1.512270450592041
+distanceTrue: 1.5122705698013306
+
+Query: 11
+Nearest neighbor-1: 37247
+distanceApproximate: 1.2205002307891846
+distanceTrue: 1.2205002307891846
+Nearest neighbor-2: 14368
+distanceApproximate: 1.2259176969528198
+distanceTrue: 1.2259176969528198
+Nearest neighbor-3: 24118
+distanceApproximate: 1.2439149618148804
+distanceTrue: 1.2439149618148804
+Nearest neighbor-4: 10508
+distanceApproximate: 1.2682615518569946
+distanceTrue: 1.2682615518569946
+Nearest neighbor-5: 13733
+distanceApproximate: 1.3301100730895996
+distanceTrue: 1.3301100730895996
+Nearest neighbor-6: 36937
+distanceApproximate: 1.3409706354141235
+distanceTrue: 1.3409706354141235
+Nearest neighbor-7: 2187
+distanceApproximate: 1.3489514589309692
+distanceTrue: 1.3489514589309692
+Nearest neighbor-8: 40808
+distanceApproximate: 1.3727378845214844
+distanceTrue: 1.3727378845214844
+Nearest neighbor-9: 39531
+distanceApproximate: 1.3788942098617554
+distanceTrue: 1.3788942098617554
+Nearest neighbor-10: 7882
+distanceApproximate: 1.3854835033416748
+distanceTrue: 1.3854833841323853
+Nearest neighbor-11: 2966
+distanceApproximate: 1.3876216411590576
+distanceTrue: 1.3876216411590576
+Nearest neighbor-12: 33192
+distanceApproximate: 1.396576166152954
+distanceTrue: 1.396576166152954
+Nearest neighbor-13: 15293
+distanceApproximate: 1.4318767786026
+distanceTrue: 1.4318767786026
+Nearest neighbor-14: 11525
+distanceApproximate: 1.4335362911224365
+distanceTrue: 1.4335362911224365
+Nearest neighbor-15: 6322
+distanceApproximate: 1.4391306638717651
+distanceTrue: 1.4391305446624756
+Nearest neighbor-16: 15594
+distanceApproximate: 1.4618916511535645
+distanceTrue: 1.4618916511535645
+Nearest neighbor-17: 39521
+distanceApproximate: 1.462880253791809
+distanceTrue: 1.462880253791809
+Nearest neighbor-18: 15201
+distanceApproximate: 1.4731297492980957
+distanceTrue: 1.4731297492980957
+Nearest neighbor-19: 28304
+distanceApproximate: 1.4905099868774414
+distanceTrue: 1.4905099868774414
+Nearest neighbor-20: 40132
+distanceApproximate: 1.496824860572815
+distanceTrue: 1.4912676811218262
+Nearest neighbor-21: 49135
+distanceApproximate: 1.5026713609695435
+distanceTrue: 1.496824860572815
+Nearest neighbor-22: 16898
+distanceApproximate: 1.5066710710525513
+distanceTrue: 1.5026713609695435
+Nearest neighbor-23: 33365
+distanceApproximate: 1.5109570026397705
+distanceTrue: 1.5066710710525513
+Nearest neighbor-24: 48489
+distanceApproximate: 1.5195887088775635
+distanceTrue: 1.5109570026397705
+Nearest neighbor-25: 28379
+distanceApproximate: 1.5208714008331299
+distanceTrue: 1.5195887088775635
+Nearest neighbor-26: 27715
+distanceApproximate: 1.525451898574829
+distanceTrue: 1.5208714008331299
+Nearest neighbor-27: 47590
+distanceApproximate: 1.5321629047393799
+distanceTrue: 1.525451898574829
+Nearest neighbor-28: 20971
+distanceApproximate: 1.5327246189117432
+distanceTrue: 1.5321629047393799
+Nearest neighbor-29: 23246
+distanceApproximate: 1.532976746559143
+distanceTrue: 1.5327246189117432
+Nearest neighbor-30: 47497
+distanceApproximate: 1.5418503284454346
+distanceTrue: 1.532976746559143
+Nearest neighbor-31: 40526
+distanceApproximate: 1.5509114265441895
+distanceTrue: 1.5418503284454346
+Nearest neighbor-32: 33917
+distanceApproximate: 1.5520265102386475
+distanceTrue: 1.550911545753479
+Nearest neighbor-33: 27309
+distanceApproximate: 1.5663760900497437
+distanceTrue: 1.5520265102386475
+Nearest neighbor-34: 3489
+distanceApproximate: 1.5758334398269653
+distanceTrue: 1.5663269758224487
+Nearest neighbor-35: 9256
+distanceApproximate: 1.5824660062789917
+distanceTrue: 1.5663760900497437
+Nearest neighbor-36: 1954
+distanceApproximate: 1.5847688913345337
+distanceTrue: 1.5758334398269653
+Nearest neighbor-37: 45222
+distanceApproximate: 1.586698055267334
+distanceTrue: 1.5824660062789917
+Nearest neighbor-38: 2724
+distanceApproximate: 1.5872807502746582
+distanceTrue: 1.5847687721252441
+Nearest neighbor-39: 9752
+distanceApproximate: 1.5940055847167969
+distanceTrue: 1.5866979360580444
+Nearest neighbor-40: 7307
+distanceApproximate: 1.602592945098877
+distanceTrue: 1.5872807502746582
+Nearest neighbor-41: 23415
+distanceApproximate: 1.6059348583221436
+distanceTrue: 1.5904581546783447
+Nearest neighbor-42: 1074
+distanceApproximate: 1.6113214492797852
+distanceTrue: 1.591646671295166
+Nearest neighbor-43: 28737
+distanceApproximate: 1.6128244400024414
+distanceTrue: 1.5928688049316406
+Nearest neighbor-44: 16600
+distanceApproximate: 1.613854169845581
+distanceTrue: 1.5937074422836304
+Nearest neighbor-45: 23930
+distanceApproximate: 1.6208082437515259
+distanceTrue: 1.5940055847167969
+Nearest neighbor-46: 16069
+distanceApproximate: 1.6265285015106201
+distanceTrue: 1.602592945098877
+Nearest neighbor-47: 24373
+distanceApproximate: 1.6298431158065796
+distanceTrue: 1.6059348583221436
+Nearest neighbor-48: 4195
+distanceApproximate: 1.6337348222732544
+distanceTrue: 1.606016755104065
+Nearest neighbor-49: 44750
+distanceApproximate: 1.6360671520233154
+distanceTrue: 1.6113214492797852
+Nearest neighbor-50: 32551
+distanceApproximate: 1.636070966720581
+distanceTrue: 1.6128243207931519
+
+Average Approximation Factor: 1.0194737911224365
+Average Recall@N: 0.7583333333333332
+Queries Per Second (QPS): 206.7627995251143
+Average Time Approximate Search (s): 0.0045288801193237305
+Average Time True Distance Computation (s): 0.014014661312103271

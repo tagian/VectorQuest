@@ -1,0 +1,1132 @@
+SUMMARY
+Method    | Time/query (s) |        QPS | Recall@N
+--------------------------------------------------
+lsh       |       0.000617 |   1621.680 |    0.005
+hypercube |       0.000379 |   2636.030 |    0.015
+ivfflat   |       0.002951 |    338.814 |    0.263
+ivfpq     |       0.001148 |    871.222 |    0.151
+neural    |       0.004529 |    220.805 |    0.262
+--------------------------------------------------
+Query Protein: A0A009I3Y5
+N = 50 
+
+Method: lsh
+Query: A0A009I3Y5
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q54B46|MED15_DICDI |    3.1913 |       No       |             - | 
+
+Method: hypercube
+Query: A0A009I3Y5
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q16654|PDK4_HUMAN |    2.3162 |       No       |             - | 
+   2 | sp|P75906|PGAB_ECOLI |    2.4677 |       No       |             - | 
+   3 | sp|O14165|YDX1_SCHPO |    2.4735 |       No       |             - | 
+   4 | sp|B8F632|G6PI_GLAP5 |    2.4800 |       No       |             - | 
+   5 | sp|B2J573|RF3_NOSP7 |    2.5131 |       No       |             - | 
+   6 | sp|Q5NRM4|CYSG_ZYMMO |    2.5339 |       No       |             - | 
+   7 | sp|Q5PKK4|GPPA_SALPA |    2.5654 |       No       |             - | 
+   8 | sp|A4WG31|GPPA_ENT38 |    2.5740 |       No       |             - | 
+   9 | sp|B7N272|GPPA_ECO81 |    2.5798 |       No       |             - | 
+  10 | sp|P40418|SWI6_KLULA |    2.5817 |       No       |             - | 
+  11 | sp|A4W6M6|SPEE_ENT38 |    2.5826 |       No       |             - | 
+  12 | sp|B1X9Z3|GPPA_ECODH |    2.5876 |       No       |             - | 
+  13 | sp|B5R1I6|PYRB_SALEP |    2.5958 |       No       |             - | 
+  14 | sp|B5FSF3|PYRB_SALDC |    2.6058 |       No       |             - | 
+  15 | sp|C5BF18|FMT_EDWI9 |    2.6062 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009I3Y5
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P14181|LICA2_HAEIF |    1.6867 |       No       |             - | 
+   2 | sp|A5UG81|KDKA_HAEIG |    1.7496 |       No       |             - | 
+   3 | sp|P44033|Y665_HAEIN |    1.8602 |       No       |             - | 
+   4 | sp|Q4QLU9|RLMC_HAEI8 |    1.9059 |       No       |             - | 
+   5 | sp|A9KYL6|UBIB_SHEB9 |    1.9852 |       No       |             - | 
+   6 | sp|Q8EKA0|SELU_SHEON |    1.9893 |       No       |             - | 
+   7 | sp|Q7MHY6|RSMC_VIBVY |    2.0032 |       No       |             - | 
+   8 | sp|B2J946|SASA_NOSP7 |    2.0078 |       No       |             - | 
+   9 | sp|Q8E9R5|UBIB_SHEON |    2.0136 |       No       |             - | 
+  10 | sp|Q6C2A3|BUD32_YARLI |    2.0189 |       No       |             - | 
+  11 | sp|A1SW96|MNMC_PSYIN |    2.0205 |       No       |             - | 
+  12 | sp|B2K7I7|RAVA_YERPB |    2.0261 |       No       |             - | 
+  13 | sp|P33800|PG187_VAR67 |    2.0267 |      Yes       |         26.1% | 
+  14 | sp|P44150|Y1273_HAEIN |    2.0271 |       No       |             - | 
+  15 | sp|P24362|KRB2_VACCW |    2.0283 |      Yes       |         26.8% | 
+
+Method: ivfpq
+Query: A0A009I3Y5
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P45512|DHAR_CITFR |    2.0573 |       No       |             - | 
+   2 | sp|Q4QLU9|RLMC_HAEI8 |    2.0906 |       No       |             - | 
+   3 | sp|Q87PM1|KT3K_VIBPA |    2.1137 |       No       |             - | 
+   4 | sp|Q7VM59|MNMC_HAEDU |    2.1231 |       No       |             - | 
+   5 | sp|Q7MAX6|TRMA_PHOLL |    2.1573 |       No       |             - | 
+   6 | sp|A6VLF9|TRMA_ACTSZ |    2.1648 |       No       |             - | 
+   7 | sp|Q1Q8I2|TPMT_PSYCK |    2.1677 |       No       |             - | 
+   8 | sp|Q8EIL1|RSMC_SHEON |    2.1728 |       No       |             - | 
+   9 | sp|Q0T8C8|SGRR_SHIF8 |    2.1826 |       No       |             - | 
+  10 | sp|Q9CN81|Y557_PASMU |    2.1841 |       No       |             - | 
+  11 | sp|A1JL00|HDA_YERE8 |    2.1875 |       No       |             - | 
+  12 | sp|Q914I7|GT045_SIFVH |    2.1883 |       No       |             - | 
+  13 | sp|B2K7I7|RAVA_YERPB |    2.1909 |       No       |             - | 
+  14 | sp|P19765|INSB_SHIFL |    2.1956 |       No       |             - | 
+  15 | sp|B1LNS5|TRMA_ECOSM |    2.1972 |       No       |             - | 
+
+Method: neural
+Query: A0A009I3Y5
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P14181|LICA2_HAEIF |    1.6867 |       No       |             - | 
+   2 | sp|A5UG81|KDKA_HAEIG |    1.7496 |       No       |             - | 
+   3 | sp|P44033|Y665_HAEIN |    1.8602 |       No       |             - | 
+   4 | sp|A9KYL6|UBIB_SHEB9 |    1.9852 |       No       |             - | 
+   5 | sp|B2J946|SASA_NOSP7 |    2.0078 |       No       |             - | 
+   6 | sp|Q8E9R5|UBIB_SHEON |    2.0136 |       No       |             - | 
+   7 | sp|Q6C2A3|BUD32_YARLI |    2.0189 |       No       |             - | 
+   8 | sp|P33800|PG187_VAR67 |    2.0267 |      Yes       |         26.1% | 
+   9 | sp|P44150|Y1273_HAEIN |    2.0271 |       No       |             - | 
+  10 | sp|P24362|KRB2_VACCW |    2.0283 |      Yes       |         26.8% | 
+  11 | sp|A2BRQ6|SASA_PROMS |    2.0325 |       No       |             - | 
+  12 | sp|Q1Q8I2|TPMT_PSYCK |    2.0367 |       No       |             - | 
+  13 | sp|Q87PM1|KT3K_VIBPA |    2.0439 |       No       |             - | 
+  14 | sp|Q9KM66|CQSS_VIBCH |    2.0461 |       No       |             - | 
+  15 | sp|Q9J523|V212_FOWPN |    2.0545 |       No       |             - | 
+
+
+================================================================================
+
+Query Protein: A0A009PCK4
+N = 50 
+
+Method: lsh
+Query: A0A009PCK4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+
+Method: hypercube
+Query: A0A009PCK4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q16654|PDK4_HUMAN |    2.3112 |       No       |             - | 
+   2 | sp|P75906|PGAB_ECOLI |    2.4611 |       No       |             - | 
+   3 | sp|O14165|YDX1_SCHPO |    2.4726 |       No       |             - | 
+   4 | sp|B8F632|G6PI_GLAP5 |    2.4746 |       No       |             - | 
+   5 | sp|B2J573|RF3_NOSP7 |    2.5002 |       No       |             - | 
+   6 | sp|Q5NRM4|CYSG_ZYMMO |    2.5272 |       No       |             - | 
+   7 | sp|Q5PKK4|GPPA_SALPA |    2.5593 |       No       |             - | 
+   8 | sp|A4WG31|GPPA_ENT38 |    2.5667 |       No       |             - | 
+   9 | sp|B7N272|GPPA_ECO81 |    2.5746 |       No       |             - | 
+  10 | sp|P40418|SWI6_KLULA |    2.5801 |       No       |             - | 
+  11 | sp|B1X9Z3|GPPA_ECODH |    2.5819 |       No       |             - | 
+  12 | sp|A4W6M6|SPEE_ENT38 |    2.5868 |       No       |             - | 
+  13 | sp|B5R1I6|PYRB_SALEP |    2.5878 |       No       |             - | 
+  14 | sp|B5FSF3|PYRB_SALDC |    2.5987 |       No       |             - | 
+  15 | sp|C4K459|SYGA_HAMD5 |    2.6109 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009PCK4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P14181|LICA2_HAEIF |    1.6715 |       No       |             - | 
+   2 | sp|A5UG81|KDKA_HAEIG |    1.7197 |       No       |             - | 
+   3 | sp|P44033|Y665_HAEIN |    1.8396 |       No       |             - | 
+   4 | sp|Q4QLU9|RLMC_HAEI8 |    1.9125 |       No       |             - | 
+   5 | sp|A9KYL6|UBIB_SHEB9 |    1.9828 |       No       |             - | 
+   6 | sp|Q8EKA0|SELU_SHEON |    1.9933 |       No       |             - | 
+   7 | sp|Q6C2A3|BUD32_YARLI |    2.0015 |       No       |             - | 
+   8 | sp|P24362|KRB2_VACCW |    2.0025 |      Yes       |         27.0% | 
+   9 | sp|B2J946|SASA_NOSP7 |    2.0050 |       No       |             - | 
+  10 | sp|Q7MHY6|RSMC_VIBVY |    2.0081 |       No       |             - | 
+  11 | sp|Q8E9R5|UBIB_SHEON |    2.0095 |       No       |             - | 
+  12 | sp|A1SW96|MNMC_PSYIN |    2.0154 |       No       |             - | 
+  13 | sp|P33800|PG187_VAR67 |    2.0166 |       No       |         26.1% | 
+  14 | sp|P44150|Y1273_HAEIN |    2.0202 |       No       |             - | 
+  15 | sp|Q9J523|V212_FOWPN |    2.0281 |       No       |             - | 
+
+Method: ivfpq
+Query: A0A009PCK4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P45512|DHAR_CITFR |    2.0599 |       No       |             - | 
+   2 | sp|Q4QLU9|RLMC_HAEI8 |    2.1028 |       No       |             - | 
+   3 | sp|Q87PM1|KT3K_VIBPA |    2.1272 |       No       |             - | 
+   4 | sp|Q7VM59|MNMC_HAEDU |    2.1323 |       No       |             - | 
+   5 | sp|Q1Q8I2|TPMT_PSYCK |    2.1569 |       No       |             - | 
+   6 | sp|Q7MAX6|TRMA_PHOLL |    2.1685 |       No       |             - | 
+   7 | sp|Q914I7|GT045_SIFVH |    2.1744 |       No       |             - | 
+   8 | sp|A6VLF9|TRMA_ACTSZ |    2.1762 |       No       |             - | 
+   9 | sp|Q9CN81|Y557_PASMU |    2.1810 |       No       |             - | 
+  10 | sp|Q8EIL1|RSMC_SHEON |    2.1829 |       No       |             - | 
+  11 | sp|Q0T8C8|SGRR_SHIF8 |    2.1851 |       No       |             - | 
+  12 | sp|A1JL00|HDA_YERE8 |    2.1858 |       No       |             - | 
+  13 | sp|P19765|INSB_SHIFL |    2.1860 |       No       |             - | 
+  14 | sp|Q6BVA4|ALG2_DEBHA |    2.1881 |       No       |             - | 
+  15 | sp|Q6CVU2|ALG1_KLULA |    2.1888 |       No       |             - | 
+
+Method: neural
+Query: A0A009PCK4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P14181|LICA2_HAEIF |    1.6715 |       No       |             - | 
+   2 | sp|A5UG81|KDKA_HAEIG |    1.7197 |       No       |             - | 
+   3 | sp|P44033|Y665_HAEIN |    1.8396 |       No       |             - | 
+   4 | sp|A9KYL6|UBIB_SHEB9 |    1.9828 |       No       |             - | 
+   5 | sp|Q6C2A3|BUD32_YARLI |    2.0015 |       No       |             - | 
+   6 | sp|P24362|KRB2_VACCW |    2.0025 |      Yes       |         27.0% | 
+   7 | sp|B2J946|SASA_NOSP7 |    2.0050 |       No       |             - | 
+   8 | sp|Q8E9R5|UBIB_SHEON |    2.0095 |       No       |             - | 
+   9 | sp|P33800|PG187_VAR67 |    2.0166 |       No       |         26.1% | 
+  10 | sp|P44150|Y1273_HAEIN |    2.0202 |       No       |             - | 
+  11 | sp|Q9J523|V212_FOWPN |    2.0281 |       No       |             - | 
+  12 | sp|Q1Q8I2|TPMT_PSYCK |    2.0288 |       No       |             - | 
+  13 | sp|A2BRQ6|SASA_PROMS |    2.0319 |       No       |             - | 
+  14 | sp|Q87PM1|KT3K_VIBPA |    2.0381 |       No       |             - | 
+  15 | sp|Q9KM66|CQSS_VIBCH |    2.0382 |       No       |             - | 
+
+
+================================================================================
+
+Query Protein: A0A001
+N = 50 
+
+Method: lsh
+Query: A0A001
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+
+Method: hypercube
+Query: A0A001
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|C5C246|MSHD_BEUC1 |    2.2734 |       No       |             - | 
+   2 | sp|A1WXV9|NUOI_HALHL |    3.0003 |       No       |             - | 
+   3 | sp|P73860|KAIC2_SYNY3 |    3.0544 |       No       |             - | 
+   4 | sp|A7HY41|NUOI_PARL1 |    3.1496 |       No       |             - | 
+   5 | sp|Q6C4X5|HUT1_YARLI |    3.3737 |       No       |             - | 
+   6 | sp|P35383|P2RY2_MOUSE |    3.4129 |       No       |             - | 
+   7 | sp|P08180|AFAE1_ECOLX |    3.9392 |       No       |             - | 
+   8 | sp|P03927|NU6M_XENLA |    4.1932 |       No       |             - | 
+   9 | sp|Q5UPE3|YL062_MIMIV |    4.4181 |       No       |             - | 
+  10 | sp|Q57869|Y426_METJA |    4.6306 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A001
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P9WQJ3|FATRP_MYCTU |    1.3396 |      Yes       |         25.3% | 
+   2 | sp|Q13BH6|NDVA_RHOPS |    1.4232 |      Yes       |         32.7% | 
+   3 | sp|Q03024|APRD_PSEAE |    1.4649 |      Yes       |         38.5% | 
+   4 | sp|Q20Z38|NDVA_RHOPB |    1.5256 |      Yes       |         23.5% | 
+   5 | sp|Q9ZEP3|CSEC_STRCO |    1.7572 |       No       |             - | 
+   6 | sp|A0K739|SSUB1_BURCH |    1.7614 |       No       |         35.6% | 
+   7 | sp|Q8P8W4|MSBA_XANCP |    1.7698 |      Yes       |         36.1% | 
+   8 | sp|Q51719|YCOBA_PROFR |    1.7701 |       No       |         30.2% | 
+   9 | sp|Q3JSR6|SSUB_BURP1 |    1.7942 |       No       |         37.1% | 
+  10 | sp|P23886|CYDC_ECOLI |    1.8079 |      Yes       |         32.1% | 
+  11 | sp|Q21BF6|MODC_RHOPB |    1.8314 |       No       |         32.8% | 
+  12 | sp|O70595|ABCB6_RAT |    1.8589 |      Yes       |         27.5% | 
+  13 | sp|Q82MV1|SSUB1_STRAW |    1.8718 |       No       |         33.3% | 
+  14 | sp|Q9NP58|ABCB6_HUMAN |    1.8719 |      Yes       |         27.6% | 
+  15 | sp|Q60AI1|POTA_METCA |    1.8987 |       No       |         30.7% | 
+
+Method: ivfpq
+Query: A0A001
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q9ZEP3|CSEC_STRCO |    1.7288 |       No       |             - | 
+   2 | sp|Q3JSR6|SSUB_BURP1 |    1.7412 |       No       |         37.1% | 
+   3 | sp|A6W3V7|RECF_KINRD |    1.7800 |       No       |             - | 
+   4 | sp|A0K739|SSUB1_BURCH |    1.7835 |       No       |         35.6% | 
+   5 | sp|Q9RQQ9|DIVL_CAUVC |    1.7837 |       No       |             - | 
+   6 | sp|P9WHR0|RIP3_MYCTO |    1.7923 |       No       |             - | 
+   7 | sp|P9WHR1|RIP3_MYCTU |    1.7923 |       No       |             - | 
+   8 | sp|A3Q5L8|MPRB_MYCSJ |    1.7951 |       No       |             - | 
+   9 | sp|P33973|PKN1_MYXXA |    1.8140 |       No       |             - | 
+  10 | sp|P0DMK6|IRLS_BURPS |    1.8226 |       No       |             - | 
+  11 | sp|Q21BF6|MODC_RHOPB |    1.8314 |       No       |         32.8% | 
+  12 | sp|I6TCK3|NIRG_PARPN |    1.8379 |       No       |             - | 
+  13 | sp|Q63NR0|HMUV_BURPS |    1.8452 |       No       |         30.9% | 
+  14 | sp|P26488|FIXK_AZOC5 |    1.8455 |       No       |             - | 
+  15 | sp|Q9K4U8|NORR2_CUPNH |    1.8483 |       No       |             - | 
+
+Method: neural
+Query: A0A001
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P9WQJ3|FATRP_MYCTU |    1.3396 |      Yes       |         25.3% | 
+   2 | sp|Q13BH6|NDVA_RHOPS |    1.4232 |      Yes       |         32.7% | 
+   3 | sp|Q03024|APRD_PSEAE |    1.4649 |      Yes       |         38.5% | 
+   4 | sp|Q20Z38|NDVA_RHOPB |    1.5256 |      Yes       |         23.5% | 
+   5 | sp|Q9ZEP3|CSEC_STRCO |    1.7572 |       No       |             - | 
+   6 | sp|A0K739|SSUB1_BURCH |    1.7614 |       No       |         35.6% | 
+   7 | sp|Q8P8W4|MSBA_XANCP |    1.7698 |      Yes       |         36.1% | 
+   8 | sp|Q51719|YCOBA_PROFR |    1.7701 |       No       |         30.2% | 
+   9 | sp|Q3JSR6|SSUB_BURP1 |    1.7942 |       No       |         37.1% | 
+  10 | sp|P23886|CYDC_ECOLI |    1.8079 |      Yes       |         32.1% | 
+  11 | sp|Q21BF6|MODC_RHOPB |    1.8314 |       No       |         32.8% | 
+  12 | sp|O70595|ABCB6_RAT |    1.8589 |      Yes       |         27.5% | 
+  13 | sp|Q82MV1|SSUB1_STRAW |    1.8718 |       No       |         33.3% | 
+  14 | sp|Q9NP58|ABCB6_HUMAN |    1.8719 |      Yes       |         27.6% | 
+  15 | sp|Q60AI1|POTA_METCA |    1.8987 |       No       |         30.7% | 
+
+
+================================================================================
+
+Query Protein: A0A002
+N = 50 
+
+Method: lsh
+Query: A0A002
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+
+Method: hypercube
+Query: A0A002
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A9H1G5|PSD_GLUDA |    2.6879 |       No       |             - | 
+   2 | sp|B2K0Y4|UBIE_YERPB |    2.7676 |       No       |             - | 
+   3 | sp|Q5QYG2|UBIE_IDILO |    2.8530 |       No       |             - | 
+   4 | sp|D4GS48|G6PD_HALVD |    2.8926 |       No       |             - | 
+   5 | sp|Q0CS97|TAZC_ASPTN |    2.9148 |       No       |             - | 
+   6 | sp|Q8UFK2|LEXA_AGRFC |    2.9150 |       No       |             - | 
+   7 | sp|Q72IH5|TRMN_THET2 |    2.9879 |       No       |             - | 
+   8 | sp|A2ELE6|ALG5C_TRIV3 |    3.0490 |       No       |             - | 
+   9 | sp|Q8FKM5|FRSA_ECOL6 |    3.0585 |       No       |             - | 
+  10 | sp|B7M268|FRSA_ECO8A |    3.0632 |       No       |             - | 
+  11 | sp|A7ZHZ8|FRSA_ECO24 |    3.0657 |       No       |             - | 
+  12 | sp|B5Z1I3|FRSA_ECO5E |    3.0668 |       No       |             - | 
+  13 | sp|A0R665|ETHA_MYCS2 |    3.0934 |       No       |             - | 
+  14 | sp|Q9I6H0|APAH2_PSEAE |    3.1042 |       No       |             - | 
+  15 | sp|A4TPK3|FRSA_YERPP |    3.1428 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A002
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P9WQJ3|FATRP_MYCTU |    1.3343 |      Yes       |         27.7% | 
+   2 | sp|Q13BH6|NDVA_RHOPS |    1.4329 |      Yes       |         29.2% | 
+   3 | sp|Q03024|APRD_PSEAE |    1.5032 |      Yes       |         31.3% | 
+   4 | sp|Q20Z38|NDVA_RHOPB |    1.5303 |      Yes       |         28.3% | 
+   5 | sp|Q8P8W4|MSBA_XANCP |    1.7463 |      Yes       |         27.8% | 
+   6 | sp|P23886|CYDC_ECOLI |    1.7578 |      Yes       |         27.8% | 
+   7 | sp|Q51719|YCOBA_PROFR |    1.7785 |       No       |         30.9% | 
+   8 | sp|Q82MV1|SSUB1_STRAW |    1.7931 |       No       |         29.5% | 
+   9 | sp|A0K739|SSUB1_BURCH |    1.8263 |       No       |         32.9% | 
+  10 | sp|Q28433|TAP1_GORGO |    1.8517 |      Yes       |         27.4% | 
+  11 | sp|Q60AI1|POTA_METCA |    1.8890 |       No       |         33.6% | 
+  12 | sp|P9WQJ4|OPPD_MYCTO |    1.8925 |       No       |         26.8% | 
+  13 | sp|O70595|ABCB6_RAT |    1.8981 |      Yes       |         31.9% | 
+  14 | sp|Q7VZE5|CYSA_BORPE |    1.8982 |       No       |         29.9% | 
+  15 | sp|Q7WGW1|CYSA_BORBR |    1.8988 |       No       |         29.5% | 
+
+Method: ivfpq
+Query: A0A002
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q3JSR6|SSUB_BURP1 |    1.8555 |       No       |         32.9% | 
+   2 | sp|A0K739|SSUB1_BURCH |    1.8631 |       No       |         32.9% | 
+   3 | sp|A6W3V7|RECF_KINRD |    1.8697 |       No       |             - | 
+   4 | sp|P0DMK6|IRLS_BURPS |    1.8836 |       No       |             - | 
+   5 | sp|P26488|FIXK_AZOC5 |    1.8884 |       No       |             - | 
+   6 | sp|Q9ZEP3|CSEC_STRCO |    1.8886 |       No       |             - | 
+   7 | sp|Q63NR0|HMUV_BURPS |    1.8963 |       No       |         28.6% | 
+   8 | sp|P9WHI9|RECF_MYCTU |    1.8964 |       No       |             - | 
+   9 | sp|A5VA37|RECF_RHIWR |    1.9035 |       No       |             - | 
+  10 | sp|B5ZWP8|RECF_RHILW |    1.9187 |       No       |             - | 
+  11 | sp|A3Q5L8|MPRB_MYCSJ |    1.9199 |       No       |             - | 
+  12 | sp|P33973|PKN1_MYXXA |    1.9276 |       No       |             - | 
+  13 | sp|Q9RQQ9|DIVL_CAUVC |    1.9331 |       No       |             - | 
+  14 | sp|Q21BF6|MODC_RHOPB |    1.9373 |       No       |         30.4% | 
+  15 | sp|A8LVH1|RECF_SALAI |    1.9409 |       No       |             - | 
+
+Method: neural
+Query: A0A002
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P9WQJ3|FATRP_MYCTU |    1.3344 |      Yes       |         27.7% | 
+   2 | sp|Q13BH6|NDVA_RHOPS |    1.4329 |      Yes       |         29.2% | 
+   3 | sp|Q03024|APRD_PSEAE |    1.5033 |      Yes       |         31.3% | 
+   4 | sp|Q20Z38|NDVA_RHOPB |    1.5303 |      Yes       |         28.3% | 
+   5 | sp|Q8P8W4|MSBA_XANCP |    1.7463 |      Yes       |         27.8% | 
+   6 | sp|P23886|CYDC_ECOLI |    1.7578 |      Yes       |         27.8% | 
+   7 | sp|Q51719|YCOBA_PROFR |    1.7785 |       No       |         30.9% | 
+   8 | sp|Q82MV1|SSUB1_STRAW |    1.7931 |       No       |         29.5% | 
+   9 | sp|A0K739|SSUB1_BURCH |    1.8263 |       No       |         32.9% | 
+  10 | sp|Q28433|TAP1_GORGO |    1.8517 |      Yes       |         27.4% | 
+  11 | sp|Q60AI1|POTA_METCA |    1.8890 |       No       |         33.6% | 
+  12 | sp|P9WQJ4|OPPD_MYCTO |    1.8925 |       No       |         26.8% | 
+  13 | sp|O70595|ABCB6_RAT |    1.8981 |      Yes       |         31.9% | 
+  14 | sp|Q7VZE5|CYSA_BORPE |    1.8982 |       No       |         29.9% | 
+  15 | sp|Q7WGW1|CYSA_BORBR |    1.8988 |       No       |         29.5% | 
+
+
+================================================================================
+
+Query Protein: A0A009HL96
+N = 50 
+
+Method: lsh
+Query: A0A009HL96
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P33112|SPAR_BACIU |    0.6421 |      Yes       |         30.8% | 
+   2 | sp|P26778|SP2AB_BACLI |    2.1358 |       No       |             - | 
+
+Method: hypercube
+Query: A0A009HL96
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q9AE24|RPRY_BACFR |    0.7792 |      Yes       |         27.6% | 
+   2 | sp|P0CAW8|CTRA_CAUVC |    0.7894 |      Yes       |         31.4% | 
+   3 | sp|Q5HPC3|ARLR_STAEQ |    1.1024 |      Yes       |         36.8% | 
+   4 | sp|P29266|3HIDH_RAT |    2.8115 |       No       |             - | 
+   5 | sp|B8HFD9|GLMU_PSECP |    2.8561 |       No       |             - | 
+   6 | sp|Q899P3|FABH_CLOTE |    2.8732 |       No       |             - | 
+   7 | sp|Q1R3C4|DSBD_ECOUT |    3.0085 |       No       |             - | 
+   8 | sp|Q2NW99|DSBD_SODGM |    3.1775 |       No       |             - | 
+   9 | sp|Q9ZUE4|GDL5_ARATH |    3.1869 |       No       |             - | 
+  10 | sp|Q5HH35|SSPA_STAAC |    3.2063 |       No       |             - | 
+  11 | sp|Q1R3U1|BTUB_ECOUT |    3.2093 |       No       |             - | 
+  12 | sp|O34731|YLBK_BACSU |    3.2173 |       No       |             - | 
+  13 | sp|Q3YV10|BTUB_SHISS |    3.2182 |       No       |             - | 
+  14 | sp|Q93Y38|GDT13_ARATH |    3.2317 |       No       |             - | 
+  15 | sp|P35223|CTNB_TRIGR |    3.2777 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009HL96
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q5HI09|GRAR_STAAC |    0.6392 |      Yes       |         26.1% | 
+   2 | sp|P33112|SPAR_BACIU |    0.6421 |      Yes       |         30.8% | 
+   3 | sp|Q99VW2|GRAR_STAAN |    0.6598 |      Yes       |         26.1% | 
+   4 | sp|Q8CQ37|GRAR_STAES |    0.6748 |      Yes       |         27.9% | 
+   5 | sp|Q99RR6|HSSR_STAAM |    0.7503 |      Yes       |         31.3% | 
+   6 | sp|Q9AE24|RPRY_BACFR |    0.7792 |      Yes       |         27.6% | 
+   7 | sp|P28257|YCF27_GALSU |    0.7835 |      Yes       |         32.8% | 
+   8 | sp|P0CAW8|CTRA_CAUVC |    0.7894 |      Yes       |         31.4% | 
+   9 | sp|A6WZ81|CTRA_BRUA4 |    0.8532 |      Yes       |         33.2% | 
+  10 | sp|P45189|PHOB_HAEIN |    0.8847 |      Yes       |         34.2% | 
+  11 | sp|A0A0H2UQ68|WALR_STRPN |    0.9563 |      Yes       |         37.3% | 
+  12 | sp|P0A4H8|CIAR_STRR6 |    0.9803 |      Yes       |         31.9% | 
+  13 | sp|P0C000|ARLR_STAAM |    1.0548 |      Yes       |         35.1% | 
+  14 | sp|Q2FH23|ARLR_STAA3 |    1.0548 |      Yes       |         35.1% | 
+  15 | sp|Q5HPC3|ARLR_STAEQ |    1.1024 |      Yes       |         36.8% | 
+
+Method: ivfpq
+Query: A0A009HL96
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q8CQ37|GRAR_STAES |    1.5985 |      Yes       |         27.9% | 
+   2 | sp|Q99VW2|GRAR_STAAN |    1.6003 |      Yes       |         26.1% | 
+   3 | sp|Q9AE24|RPRY_BACFR |    1.6014 |      Yes       |         27.6% | 
+   4 | sp|P26319|FIMZ_SALTY |    1.6048 |      Yes       |         29.5% | 
+   5 | sp|A6WZ81|CTRA_BRUA4 |    1.6060 |      Yes       |         33.2% | 
+   6 | sp|P0CAW8|CTRA_CAUVC |    1.6087 |      Yes       |         31.4% | 
+   7 | sp|P33112|SPAR_BACIU |    1.6132 |      Yes       |         30.8% | 
+   8 | sp|Q5HI09|GRAR_STAAC |    1.6155 |      Yes       |         26.1% | 
+   9 | sp|P28257|YCF27_GALSU |    1.6185 |      Yes       |         32.8% | 
+  10 | sp|Q8DVB7|LYTR_STRMU |    1.6241 |      Yes       |         28.7% | 
+  11 | sp|Q1XDE4|YCF29_PYRYE |    1.6322 |      Yes       |         30.9% | 
+  12 | sp|P60610|LYTR_STAAN |    1.6381 |       No       |         33.7% | 
+  13 | sp|Q8NYH3|LYTR_STAAW |    1.6381 |       No       |         33.7% | 
+  14 | sp|Q6GCL1|LYTR_STAAS |    1.6381 |       No       |         33.7% | 
+  15 | sp|P44845|NARP_HAEIN |    1.6482 |       No       |         22.6% | 
+
+Method: neural
+Query: A0A009HL96
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q5HI09|GRAR_STAAC |    0.6392 |      Yes       |         26.1% | 
+   2 | sp|P33112|SPAR_BACIU |    0.6421 |      Yes       |         30.8% | 
+   3 | sp|Q99VW2|GRAR_STAAN |    0.6598 |      Yes       |         26.1% | 
+   4 | sp|Q8CQ37|GRAR_STAES |    0.6748 |      Yes       |         27.9% | 
+   5 | sp|Q99RR6|HSSR_STAAM |    0.7503 |      Yes       |         31.3% | 
+   6 | sp|Q9AE24|RPRY_BACFR |    0.7792 |      Yes       |         27.6% | 
+   7 | sp|P28257|YCF27_GALSU |    0.7835 |      Yes       |         32.8% | 
+   8 | sp|P0CAW8|CTRA_CAUVC |    0.7894 |      Yes       |         31.4% | 
+   9 | sp|A6WZ81|CTRA_BRUA4 |    0.8532 |      Yes       |         33.2% | 
+  10 | sp|P45189|PHOB_HAEIN |    0.8847 |      Yes       |         34.2% | 
+  11 | sp|A0A0H2UQ68|WALR_STRPN |    0.9563 |      Yes       |         37.3% | 
+  12 | sp|P0A4H8|CIAR_STRR6 |    0.9803 |      Yes       |         31.9% | 
+  13 | sp|P0C000|ARLR_STAAM |    1.0548 |      Yes       |         35.1% | 
+  14 | sp|Q2FH23|ARLR_STAA3 |    1.0548 |      Yes       |         35.1% | 
+  15 | sp|Q5HPC3|ARLR_STAEQ |    1.1024 |      Yes       |         36.8% | 
+
+
+================================================================================
+
+Query Protein: A0A009HLV9
+N = 50 
+
+Method: lsh
+Query: A0A009HLV9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P28787|NTRC_PROHU |    0.5702 |      Yes       |         62.5% | 
+   2 | sp|B1XBQ2|TRMN6_ECODH |    2.1825 |       No       |             - | 
+   3 | sp|Q0T1T1|TRMN6_SHIF8 |    2.1896 |       No       |             - | 
+   4 | sp|B7M8I9|TRMN6_ECO8A |    2.1896 |       No       |             - | 
+   5 | sp|B2TYI8|TRMN6_SHIB3 |    2.2098 |       No       |             - | 
+   6 | sp|A9MQU9|AZOR_SALAR |    2.2917 |       No       |             - | 
+   7 | sp|P31655|CADH2_EUCGU |    2.6051 |       No       |             - | 
+   8 | sp|Q8BKE9|IFT74_MOUSE |    2.8921 |       No       |             - | 
+
+Method: hypercube
+Query: A0A009HLV9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q8DB47|FADJ_VIBVU |    1.8640 |       No       |             - | 
+   2 | sp|O57859|RADB_PYRHO |    1.9389 |       No       |             - | 
+   3 | sp|O61856|HACL2_CAEEL |    1.9894 |       No       |             - | 
+   4 | sp|Q1CDL5|GLGC_YERPN |    2.0922 |       No       |             - | 
+   5 | sp|O14165|YDX1_SCHPO |    2.1033 |       No       |             - | 
+   6 | sp|Q83MF7|DDLB_SHIFL |    2.1343 |       No       |             - | 
+   7 | sp|A3DF27|HRCA_ACET2 |    2.1498 |       No       |             - | 
+   8 | sp|Q5PKK4|GPPA_SALPA |    2.1542 |       No       |             - | 
+   9 | sp|A4WG31|GPPA_ENT38 |    2.1664 |       No       |             - | 
+  10 | sp|B7N272|GPPA_ECO81 |    2.1741 |       No       |             - | 
+  11 | sp|B1MZX5|GPDA_LEUCK |    2.1755 |       No       |             - | 
+  12 | sp|B1X9Z3|GPPA_ECODH |    2.1764 |       No       |             - | 
+  13 | sp|A7ZP83|MEND_ECO24 |    2.2179 |       No       |             - | 
+  14 | sp|A0L626|ILVC_MAGMM |    2.2341 |       No       |             - | 
+  15 | sp|B5BL97|SPEE_SALPK |    2.2345 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009HLV9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P28787|NTRC_PROHU |    0.5702 |      Yes       |         62.5% | 
+   2 | sp|Q06065|ATOC_ECOLI |    0.8873 |      Yes       |         41.3% | 
+   3 | sp|Q5E3W8|NORR_ALIF1 |    0.9154 |      Yes       |         44.1% | 
+   4 | sp|P23747|ALGB_PSEAE |    0.9505 |      Yes       |         40.0% | 
+   5 | sp|O87455|LUXO_VIBC3 |    0.9553 |      Yes       |         39.6% | 
+   6 | sp|P59402|NORR_SHIFL |    0.9873 |      Yes       |         40.3% | 
+   7 | sp|A8A3I6|NORR_ECOHS |    0.9989 |      Yes       |         38.2% | 
+   8 | sp|B6I695|NORR_ECOSE |    1.0088 |      Yes       |         41.0% | 
+   9 | sp|A1KU52|RUVB_NEIMF |    1.0106 |       No       |             - | 
+  10 | sp|B7N6T9|NORR_ECOLU |    1.0129 |      Yes       |         45.5% | 
+  11 | sp|Q0TEH1|NORR_ECOL5 |    1.0145 |      Yes       |         40.7% | 
+  12 | sp|P36219|WTSA_PANSE |    1.0268 |      Yes       |         40.9% | 
+  13 | sp|B4T3B0|NORR_SALNS |    1.0292 |      Yes       |         38.4% | 
+  14 | sp|B4TT16|NORR_SALSV |    1.0390 |      Yes       |         38.1% | 
+  15 | sp|Q8EEF3|RUVB_SHEON |    1.0507 |       No       |             - | 
+
+Method: ivfpq
+Query: A0A009HLV9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q5E3W8|NORR_ALIF1 |    1.1297 |      Yes       |         44.1% | 
+   2 | sp|P59402|NORR_SHIFL |    1.1492 |      Yes       |         40.3% | 
+   3 | sp|B6I695|NORR_ECOSE |    1.1492 |      Yes       |         41.0% | 
+   4 | sp|B4TT16|NORR_SALSV |    1.1512 |      Yes       |         38.1% | 
+   5 | sp|B4T3B0|NORR_SALNS |    1.1512 |      Yes       |         38.4% | 
+   6 | sp|P36219|WTSA_PANSE |    1.1554 |      Yes       |         40.9% | 
+   7 | sp|Q05B83|RFC2_BOVIN |    1.1569 |       No       |             - | 
+   8 | sp|O94449|RFC4_SCHPO |    1.1583 |       No       |             - | 
+   9 | sp|P28787|NTRC_PROHU |    1.1584 |      Yes       |         62.5% | 
+  10 | sp|A1KU52|RUVB_NEIMF |    1.1611 |       No       |             - | 
+  11 | sp|Q7U9W7|RUVB_PARMW |    1.1688 |       No       |             - | 
+  12 | sp|Q0TEH1|NORR_ECOL5 |    1.1743 |      Yes       |         40.7% | 
+  13 | sp|B7N6T9|NORR_ECOLU |    1.1743 |      Yes       |         45.5% | 
+  14 | sp|A8A3I6|NORR_ECOHS |    1.1743 |      Yes       |         38.2% | 
+  15 | sp|Q8EEF3|RUVB_SHEON |    1.1772 |       No       |             - | 
+
+Method: neural
+Query: A0A009HLV9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P28787|NTRC_PROHU |    0.5702 |      Yes       |         62.5% | 
+   2 | sp|Q06065|ATOC_ECOLI |    0.8873 |      Yes       |         41.3% | 
+   3 | sp|Q5E3W8|NORR_ALIF1 |    0.9154 |      Yes       |         44.1% | 
+   4 | sp|P23747|ALGB_PSEAE |    0.9505 |      Yes       |         40.0% | 
+   5 | sp|O87455|LUXO_VIBC3 |    0.9553 |      Yes       |         39.6% | 
+   6 | sp|P59402|NORR_SHIFL |    0.9873 |      Yes       |         40.3% | 
+   7 | sp|A8A3I6|NORR_ECOHS |    0.9989 |      Yes       |         38.2% | 
+   8 | sp|B6I695|NORR_ECOSE |    1.0088 |      Yes       |         41.0% | 
+   9 | sp|A1KU52|RUVB_NEIMF |    1.0106 |       No       |             - | 
+  10 | sp|B7N6T9|NORR_ECOLU |    1.0129 |      Yes       |         45.5% | 
+  11 | sp|Q0TEH1|NORR_ECOL5 |    1.0145 |      Yes       |         40.7% | 
+  12 | sp|P36219|WTSA_PANSE |    1.0268 |      Yes       |         40.9% | 
+  13 | sp|B4T3B0|NORR_SALNS |    1.0292 |      Yes       |         38.4% | 
+  14 | sp|B4TT16|NORR_SALSV |    1.0390 |      Yes       |         38.1% | 
+  15 | sp|Q8EEF3|RUVB_SHEON |    1.0507 |       No       |             - | 
+
+
+================================================================================
+
+Query Protein: A0A009HN45
+N = 50 
+
+Method: lsh
+Query: A0A009HN45
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q50939|UVRB_NEIGO |    0.8689 |       No       |             - | 
+   2 | sp|Q821L5|SECA_CHLCV |    0.9594 |       No       |             - | 
+   3 | sp|Q741E5|UVRC_MYCPA |    1.6735 |       No       |             - | 
+   4 | sp|A1WUY7|SYM_HALHL |    1.9161 |       No       |             - | 
+   5 | sp|Q7WLT5|MUTS_BORBR |    1.9844 |       No       |             - | 
+   6 | sp|Q7VY01|MUTS_BORPE |    1.9928 |       No       |             - | 
+   7 | sp|A2VD95|ECSIT_XENLA |    2.0741 |       No       |             - | 
+   8 | sp|A2X2G3|PP2A3_ORYSI |    2.1786 |       No       |             - | 
+   9 | sp|Q0E2S4|PP2A3_ORYSJ |    2.1786 |       No       |             - | 
+  10 | sp|Q87BL5|SYI_XYLFT |    2.2729 |       No       |             - | 
+  11 | sp|Q5P722|PTH_AROAE |    2.3791 |       No       |             - | 
+  12 | sp|Q6WRT6|HCP_RHOCA |    2.4338 |       No       |             - | 
+
+Method: hypercube
+Query: A0A009HN45
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q0HMR2|RAPA_SHESM |    0.7921 |      Yes       |         30.1% | 
+   2 | sp|Q0HR19|RAPA_SHESR |    0.7961 |      Yes       |         30.1% | 
+   3 | sp|Q641Y8|DDX1_RAT |    1.1478 |       No       |             - | 
+   4 | sp|Q5NVJ8|DDX1_PONAB |    1.1669 |       No       |             - | 
+   5 | sp|Q5RF63|RECQ1_PONAB |    1.2478 |       No       |             - | 
+   6 | sp|Q5HA05|SECA_EHRRW |    1.2758 |       No       |             - | 
+   7 | sp|Q3K0N2|UVRC_STRA1 |    1.2893 |       No       |             - | 
+   8 | sp|Q21PW4|DNAA_SACD2 |    1.3796 |       No       |             - | 
+   9 | sp|Q1MSG8|DNAA_LAWIP |    1.3823 |       No       |             - | 
+  10 | sp|Q5L8X0|REX_BACFN |    1.5002 |       No       |             - | 
+  11 | sp|Q54R41|GPA9_DICDI |    1.5239 |       No       |             - | 
+  12 | sp|P39677|RRF2M_YEAST |    1.6000 |       No       |             - | 
+  13 | sp|Q5HTS6|MNMG_CAMJR |    1.6038 |       No       |             - | 
+  14 | sp|A5DGM1|GET3_PICGU |    1.6122 |       No       |             - | 
+  15 | sp|P45876|DCMR_METED |    1.6157 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009HN45
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A7MSB2|RAPA_VIBC1 |    0.6813 |      Yes       |         28.6% | 
+   2 | sp|Q9ZDW2|UVRB_RICPR |    0.7404 |       No       |             - | 
+   3 | sp|B0BT63|RAPA_ACTPJ |    0.7598 |      Yes       |         31.8% | 
+   4 | sp|P52126|ABPB_ECOLI |    0.7920 |       No       |             - | 
+   5 | sp|Q0HMR2|RAPA_SHESM |    0.7921 |      Yes       |         30.1% | 
+   6 | sp|Q0HR19|RAPA_SHESR |    0.7961 |      Yes       |         30.1% | 
+   7 | sp|Q99ZA5|UVRB_STRP1 |    0.8060 |       No       |             - | 
+   8 | sp|Q1JBD1|UVRB_STRPB |    0.8068 |       No       |             - | 
+   9 | sp|Q5X0E6|UVRB_LEGPL |    0.8284 |       No       |             - | 
+  10 | sp|A6QKD8|SECA2_STAAE |    0.8316 |       No       |             - | 
+  11 | sp|A1A7A6|RAPA_ECOK1 |    0.8375 |      Yes       |         30.9% | 
+  12 | sp|Q3K063|SECA2_STRA1 |    0.8402 |       No       |             - | 
+  13 | sp|A7ZW09|RAPA_ECOHS |    0.8448 |      Yes       |         30.9% | 
+  14 | sp|P0C9B2|VF706_ASFWA |    0.8457 |       No       |             - | 
+  15 | sp|Q03AL7|UVRB_LACP3 |    0.8561 |       No       |             - | 
+
+Method: ivfpq
+Query: A0A009HN45
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q1JBD1|UVRB_STRPB |    0.9277 |       No       |             - | 
+   2 | sp|Q99ZA5|UVRB_STRP1 |    0.9277 |       No       |             - | 
+   3 | sp|Q03AL7|UVRB_LACP3 |    0.9286 |       No       |             - | 
+   4 | sp|Q71WT9|UVRB_LISMF |    0.9351 |       No       |             - | 
+   5 | sp|A7FKM4|UVRB_YERP3 |    0.9367 |       No       |             - | 
+   6 | sp|Q5X0E6|UVRB_LEGPL |    0.9402 |       No       |             - | 
+   7 | sp|B0BT63|RAPA_ACTPJ |    0.9437 |      Yes       |         31.8% | 
+   8 | sp|Q54986|UVRB_STRPN |    0.9581 |       No       |             - | 
+   9 | sp|Q3K063|SECA2_STRA1 |    0.9594 |       No       |             - | 
+  10 | sp|Q9T1Q7|VP41_BPAPS |    0.9691 |       No       |         22.4% | 
+  11 | sp|A7MSB2|RAPA_VIBC1 |    0.9784 |      Yes       |         28.6% | 
+  12 | sp|Q2WCN1|SECA2_LISWE |    0.9811 |       No       |             - | 
+  13 | sp|P52126|ABPB_ECOLI |    0.9843 |       No       |             - | 
+  14 | sp|C0MBD7|UVRB_STRE4 |    0.9846 |       No       |             - | 
+  15 | sp|Q50939|UVRB_NEIGO |    0.9847 |       No       |             - | 
+
+Method: neural
+Query: A0A009HN45
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A7MSB2|RAPA_VIBC1 |    0.6813 |      Yes       |         28.6% | 
+   2 | sp|Q9ZDW2|UVRB_RICPR |    0.7404 |       No       |             - | 
+   3 | sp|B0BT63|RAPA_ACTPJ |    0.7598 |      Yes       |         31.8% | 
+   4 | sp|P52126|ABPB_ECOLI |    0.7920 |       No       |             - | 
+   5 | sp|Q0HMR2|RAPA_SHESM |    0.7921 |      Yes       |         30.1% | 
+   6 | sp|Q0HR19|RAPA_SHESR |    0.7961 |      Yes       |         30.1% | 
+   7 | sp|Q99ZA5|UVRB_STRP1 |    0.8060 |       No       |             - | 
+   8 | sp|Q1JBD1|UVRB_STRPB |    0.8068 |       No       |             - | 
+   9 | sp|Q5X0E6|UVRB_LEGPL |    0.8284 |       No       |             - | 
+  10 | sp|A1A7A6|RAPA_ECOK1 |    0.8375 |      Yes       |         30.9% | 
+  11 | sp|A7ZW09|RAPA_ECOHS |    0.8448 |      Yes       |         30.9% | 
+  12 | sp|P0C9B2|VF706_ASFWA |    0.8457 |       No       |             - | 
+  13 | sp|Q03AL7|UVRB_LACP3 |    0.8561 |       No       |             - | 
+  14 | sp|Q9ZKA0|UVRB_HELPJ |    0.8680 |       No       |             - | 
+  15 | sp|Q50939|UVRB_NEIGO |    0.8689 |       No       |             - | 
+
+
+================================================================================
+
+Query Protein: A0A009HQC9
+N = 50 
+
+Method: lsh
+Query: A0A009HQC9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q0HMR2|RAPA_SHESM |    0.5206 |      Yes       |         44.3% | 
+   2 | sp|Q2Y647|SECA1_NITMU |    1.2333 |       No       |             - | 
+   3 | sp|P18588|MX1_RAT |    1.6976 |       No       |             - | 
+   4 | sp|B8HAZ0|ATPG_PSECP |    2.0493 |       No       |             - | 
+   5 | sp|P42850|PPSA_PYRFU |    2.2971 |       No       |             - | 
+
+Method: hypercube
+Query: A0A009HQC9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A1A7A6|RAPA_ECOK1 |    0.5734 |      Yes       |         42.2% | 
+   2 | sp|A7ZW09|RAPA_ECOHS |    0.5787 |      Yes       |         42.3% | 
+   3 | sp|A7MSB2|RAPA_VIBC1 |    0.5860 |      Yes       |         44.0% | 
+   4 | sp|A6QKD8|SECA2_STAAE |    1.1440 |       No       |             - | 
+   5 | sp|Q49VV2|SECA_STAS1 |    1.5082 |       No       |             - | 
+   6 | sp|Q5M1Z0|MUTS_STRT1 |    1.5813 |       No       |             - | 
+   7 | sp|Q9QUL6|NSF_RAT |    1.6629 |       No       |             - | 
+   8 | sp|B7H1V4|RECA_ACIB3 |    1.6642 |       No       |             - | 
+   9 | sp|P0A3M0|KITH_SHIFL |    1.6668 |       No       |             - | 
+  10 | sp|P46460|NSF_MOUSE |    1.6672 |       No       |             - | 
+  11 | sp|P34147|RACA_DICDI |    1.6980 |       No       |             - | 
+  12 | sp|B2K7I7|RAVA_YERPB |    1.7027 |       No       |             - | 
+  13 | sp|Q7MAX6|TRMA_PHOLL |    1.7331 |       No       |             - | 
+  14 | sp|Q85FR4|EFTS_CYAM1 |    1.7543 |       No       |             - | 
+  15 | sp|Q25AA3|MRE11_ORYSI |    1.7656 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009HQC9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q0HR19|RAPA_SHESR |    0.5187 |      Yes       |         44.5% | 
+   2 | sp|Q0HMR2|RAPA_SHESM |    0.5206 |      Yes       |         44.3% | 
+   3 | sp|A0KGL5|RAPA_AERHH |    0.5214 |      Yes       |         45.2% | 
+   4 | sp|A1A7A6|RAPA_ECOK1 |    0.5734 |      Yes       |         42.2% | 
+   5 | sp|A7ZW09|RAPA_ECOHS |    0.5787 |      Yes       |         42.3% | 
+   6 | sp|B0BT63|RAPA_ACTPJ |    0.5791 |      Yes       |         40.4% | 
+   7 | sp|A7MSB2|RAPA_VIBC1 |    0.5860 |      Yes       |         44.0% | 
+   8 | sp|Q48LP5|RAPA_PSE14 |    0.6086 |      Yes       |         44.1% | 
+   9 | sp|B5FI41|RAPA_SALDC |    0.6097 |      Yes       |         42.3% | 
+  10 | sp|Q5PDF0|RAPA_SALPA |    0.6127 |      Yes       |         42.3% | 
+  11 | sp|Q3KGV8|RAPA_PSEPF |    0.6689 |      Yes       |         45.4% | 
+  12 | sp|Q9HYT6|RAPA_PSEAE |    0.7451 |      Yes       |         46.4% | 
+  13 | sp|A7FKM4|UVRB_YERP3 |    0.9403 |       No       |             - | 
+  14 | sp|C5BEJ2|UVRB_EDWI9 |    0.9428 |       No       |             - | 
+  15 | sp|A9MTI2|UVRB_SALPB |    0.9867 |       No       |             - | 
+
+Method: ivfpq
+Query: A0A009HQC9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|B0BT63|RAPA_ACTPJ |    0.8699 |      Yes       |         40.4% | 
+   2 | sp|A7ZW09|RAPA_ECOHS |    0.8854 |      Yes       |         42.3% | 
+   3 | sp|B5FI41|RAPA_SALDC |    0.8854 |      Yes       |         42.3% | 
+   4 | sp|A1A7A6|RAPA_ECOK1 |    0.8867 |      Yes       |         42.2% | 
+   5 | sp|Q5PDF0|RAPA_SALPA |    0.8937 |      Yes       |         42.3% | 
+   6 | sp|A0KGL5|RAPA_AERHH |    0.8975 |      Yes       |         45.2% | 
+   7 | sp|Q48LP5|RAPA_PSE14 |    0.9236 |      Yes       |         44.1% | 
+   8 | sp|A7MSB2|RAPA_VIBC1 |    0.9237 |      Yes       |         44.0% | 
+   9 | sp|Q0HMR2|RAPA_SHESM |    0.9317 |      Yes       |         44.3% | 
+  10 | sp|Q0HR19|RAPA_SHESR |    0.9317 |      Yes       |         44.5% | 
+  11 | sp|Q3KGV8|RAPA_PSEPF |    0.9498 |      Yes       |         45.4% | 
+  12 | sp|Q9HYT6|RAPA_PSEAE |    0.9583 |      Yes       |         46.4% | 
+  13 | sp|C5BEJ2|UVRB_EDWI9 |    0.9795 |       No       |             - | 
+  14 | sp|Q5X0E6|UVRB_LEGPL |    1.0135 |       No       |             - | 
+  15 | sp|A7FKM4|UVRB_YERP3 |    1.0192 |       No       |             - | 
+
+Method: neural
+Query: A0A009HQC9
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q0HR19|RAPA_SHESR |    0.5187 |      Yes       |         44.5% | 
+   2 | sp|Q0HMR2|RAPA_SHESM |    0.5206 |      Yes       |         44.3% | 
+   3 | sp|A0KGL5|RAPA_AERHH |    0.5214 |      Yes       |         45.2% | 
+   4 | sp|A1A7A6|RAPA_ECOK1 |    0.5734 |      Yes       |         42.2% | 
+   5 | sp|A7ZW09|RAPA_ECOHS |    0.5787 |      Yes       |         42.3% | 
+   6 | sp|B0BT63|RAPA_ACTPJ |    0.5791 |      Yes       |         40.4% | 
+   7 | sp|A7MSB2|RAPA_VIBC1 |    0.5860 |      Yes       |         44.0% | 
+   8 | sp|Q48LP5|RAPA_PSE14 |    0.6086 |      Yes       |         44.1% | 
+   9 | sp|B5FI41|RAPA_SALDC |    0.6097 |      Yes       |         42.3% | 
+  10 | sp|Q5PDF0|RAPA_SALPA |    0.6127 |      Yes       |         42.3% | 
+  11 | sp|Q3KGV8|RAPA_PSEPF |    0.6689 |      Yes       |         45.4% | 
+  12 | sp|Q9HYT6|RAPA_PSEAE |    0.7451 |      Yes       |         46.4% | 
+  13 | sp|A7FKM4|UVRB_YERP3 |    0.9403 |       No       |             - | 
+  14 | sp|C5BEJ2|UVRB_EDWI9 |    0.9428 |       No       |             - | 
+  15 | sp|C0PWY7|UVRB_SALPC |    0.9867 |       No       |             - | 
+
+
+================================================================================
+
+Query Protein: A0A009HPM0
+N = 50 
+
+Method: lsh
+Query: A0A009HPM0
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A5DME6|LKA41_PICGU |    1.9568 |       No       |             - | 
+   2 | sp|B9DJK9|Y414_STACT |    2.0254 |       No       |             - | 
+   3 | sp|Q5RGQ2|ANM8B_DANRE |    2.0905 |       No       |             - | 
+   4 | sp|Q5FL58|Y691_LACAC |    2.0982 |       No       |             - | 
+   5 | sp|Q8CTE3|Y548_STAES |    2.1925 |       No       |             - | 
+   6 | sp|Q9C6T1|PMK_ARATH |    2.2563 |       No       |             - | 
+   7 | sp|Q58D55|BGAL_BOVIN |    2.2702 |       No       |             - | 
+   8 | sp|Q2YSG2|Y719_STAAB |    2.2985 |       No       |             - | 
+   9 | sp|A7HM73|Y1159_FERNB |    2.3395 |       No       |             - | 
+  10 | sp|O60234|GMFG_HUMAN |    2.4215 |       No       |             - | 
+  11 | sp|Q3MFL9|PSB28_TRIV2 |    2.4867 |       No       |             - | 
+  12 | sp|P38282|SP381_YEAST |    2.8540 |       No       |             - | 
+  13 | sp|Q5ZS69|RL27_LEGPH |    2.8637 |       No       |             - | 
+
+Method: hypercube
+Query: A0A009HPM0
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q56128|RCSC_SALTI |    1.7670 |       No       |             - | 
+   2 | sp|Q6AQA5|RLMKL_DESPS |    1.8098 |       No       |             - | 
+   3 | sp|O24864|CHEV1_HELPY |    1.8184 |       No       |             - | 
+   4 | sp|Q5X8U7|DAPB_LEGPA |    1.8308 |       No       |             - | 
+   5 | sp|Q74SR9|TRMN6_YERPE |    1.8633 |       No       |             - | 
+   6 | sp|Q66EG3|PANB_YERPS |    1.9075 |       No       |             - | 
+   7 | sp|A0KWN3|UBIG_SHESA |    1.9602 |       No       |             - | 
+   8 | sp|Q5WZ76|AROQ_LEGPL |    1.9716 |       No       |             - | 
+   9 | sp|O80543|Y1280_ARATH |    1.9847 |       No       |             - | 
+  10 | sp|A1WC04|DDL_ACISJ |    1.9860 |       No       |             - | 
+  11 | sp|A7FGU1|RLMF_YERP3 |    2.0252 |       No       |             - | 
+  12 | sp|Q52424|AAC2_PROST |    2.0407 |       No       |             - | 
+  13 | sp|P41888|TNR3_SCHPO |    2.0503 |       No       |             - | 
+  14 | sp|A1A7I0|PANB_ECOK1 |    2.0584 |       No       |             - | 
+  15 | sp|P0DMP3|DMA_SALTY |    2.0949 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009HPM0
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q612F5|PCCA_CAEBR |    1.2698 |      Yes       |         40.7% | 
+   2 | sp|Q5I0C3|MCCA_RAT |    1.2886 |      Yes       |         46.8% | 
+   3 | sp|Q9CMJ8|RIMK_PASMU |    1.3521 |       No       |             - | 
+   4 | sp|B2TWG0|TRMA_SHIB3 |    1.4365 |       No       |             - | 
+   5 | sp|Q6FAM6|PURT_ACIAD |    1.4379 |       No       |         25.9% | 
+   6 | sp|B1LNS5|TRMA_ECOSM |    1.4492 |       No       |             - | 
+   7 | sp|Q88XP4|Y1151_LACPL |    1.4522 |       No       |             - | 
+   8 | sp|A1RP91|TRMA_SHESW |    1.4544 |       No       |             - | 
+   9 | sp|B5BJN9|TRMA_SALPK |    1.4570 |       No       |             - | 
+  10 | sp|Q5PK68|TRMA_SALPA |    1.4570 |       No       |             - | 
+  11 | sp|Q07YK6|PURT_SHEFN |    1.4612 |      Yes       |         26.9% | 
+  12 | sp|Q5E320|RLMD_ALIF1 |    1.4799 |       No       |             - | 
+  13 | sp|B0VRJ4|RSMC_ACIBS |    1.4815 |       No       |             - | 
+  14 | sp|Q7MHY6|RSMC_VIBVY |    1.4859 |       No       |             - | 
+  15 | sp|A6VLF9|TRMA_ACTSZ |    1.4871 |       No       |             - | 
+
+Method: ivfpq
+Query: A0A009HPM0
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q3IBW7|RLMF_PSET1 |    1.5206 |       No       |             - | 
+   2 | sp|Q0I4C6|RLMKL_HISS1 |    1.5350 |       No       |             - | 
+   3 | sp|B1LNS5|TRMA_ECOSM |    1.5381 |       No       |             - | 
+   4 | sp|Q5BJ68|NB5R2_XENTR |    1.5435 |       No       |             - | 
+   5 | sp|B1KD54|RLMG_SHEWM |    1.5446 |       No       |             - | 
+   6 | sp|Q21P11|RLMF_SACD2 |    1.5448 |       No       |             - | 
+   7 | sp|Q88XP4|Y1151_LACPL |    1.5454 |       No       |             - | 
+   8 | sp|A1RP91|TRMA_SHESW |    1.5475 |       No       |             - | 
+   9 | sp|Q5PJE2|LSRG_SALPA |    1.5477 |       No       |             - | 
+  10 | sp|A3QHZ8|RSMC_SHELP |    1.5478 |       No       |             - | 
+  11 | sp|B2TWG0|TRMA_SHIB3 |    1.5494 |       No       |             - | 
+  12 | sp|A4Y7J8|RSMF_SHEPC |    1.5524 |       No       |             - | 
+  13 | sp|A1RIZ0|RSMF_SHESW |    1.5524 |       No       |             - | 
+  14 | sp|Q081I3|RSMF_SHEFN |    1.5542 |       No       |             - | 
+  15 | sp|B0VRJ4|RSMC_ACIBS |    1.5543 |       No       |             - | 
+
+Method: neural
+Query: A0A009HPM0
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q9CL07|GLPB_PASMU |    1.5665 |       No       |             - | 
+   2 | sp|Q65R09|GLPB_MANSM |    1.5829 |       No       |             - | 
+   3 | sp|B6I4D2|WECG_ECOSE |    1.5885 |       No       |             - | 
+   4 | sp|B6HZX3|MHPA_ECOSE |    1.5966 |       No       |             - | 
+   5 | sp|A1UQU7|MNMG_BARBK |    1.5991 |       No       |             - | 
+   6 | sp|Q7MIT5|MNMC_VIBVY |    1.5997 |       No       |             - | 
+   7 | sp|B4SYE2|MNMG_SALNS |    1.6036 |       No       |             - | 
+   8 | sp|B1IWZ7|MNMG_ECOLC |    1.6319 |       No       |             - | 
+   9 | sp|A7ZTV2|MNMG_ECO24 |    1.6319 |       No       |             - | 
+  10 | sp|Q5X0Z8|MNMG_LEGPA |    1.6332 |       No       |             - | 
+  11 | sp|B2TUN4|MNMG_SHIB3 |    1.6374 |       No       |             - | 
+  12 | sp|P36640|ATMA_SALTY |    1.6378 |       No       |             - | 
+  13 | sp|Q5WSS4|MNMG_LEGPL |    1.6387 |       No       |             - | 
+  14 | sp|P77473|PDEB_ECOLI |    1.6409 |       No       |             - | 
+  15 | sp|C3LP59|MNMC_VIBCM |    1.6414 |       No       |             - | 
+
+
+================================================================================
+
+Query Protein: A0A009IB02
+N = 50 
+
+Method: lsh
+Query: A0A009IB02
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+
+Method: hypercube
+Query: A0A009IB02
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q9V2C6|PGK2_PYRAB |    4.3470 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A009IB02
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P10802|ODP2_AZOVI |    1.1889 |      Yes       |         45.8% | 
+   2 | sp|P11961|ODP2_GEOSE |    1.9830 |      Yes       |         33.0% | 
+   3 | sp|Q9SQI8|ODP24_ARATH |    2.0060 |      Yes       |         28.8% | 
+   4 | sp|P49786|BCCP_BACSU |    2.0084 |       No       |             - | 
+   5 | sp|P22439|ODPX_BOVIN |    2.1937 |      Yes       |         25.5% | 
+   6 | sp|P43874|BCCP_HAEIN |    2.2208 |      Yes       |         41.4% | 
+   7 | sp|P29337|BCCP_STRMU |    2.2889 |      Yes       |         41.4% | 
+   8 | sp|P02904|BCCP_PROFR |    2.3510 |      Yes       |         39.7% | 
+   9 | sp|P0ABE1|BCCP_SHIFL |    2.4434 |      Yes       |         36.2% | 
+  10 | sp|Q06881|BCCP_NOSS1 |    2.4752 |      Yes       |         31.9% | 
+  11 | sp|Q68XI8|ODO2_RICTY |    2.5510 |      Yes       |         28.3% | 
+  12 | sp|B5XWP9|RNFC_KLEP3 |    2.5566 |       No       |             - | 
+  13 | sp|A9N025|RSXC_SALPB |    2.6263 |       No       |             - | 
+  14 | sp|A8AH10|RNFC_CITK8 |    2.6439 |       No       |             - | 
+  15 | sp|P39099|DEGQ_ECOLI |    2.6563 |       No       |             - | 
+
+Method: ivfpq
+Query: A0A009IB02
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P49786|BCCP_BACSU |    2.4154 |       No       |             - | 
+   2 | sp|Q10168|NSP1_SCHPO |    2.4312 |       No       |             - | 
+   3 | sp|B0RLE5|TONB_XANCB |    2.4568 |       No       |             - | 
+   4 | sp|A6ZQH3|HS150_YEAS7 |    2.4926 |       No       |             - | 
+   5 | sp|P82903|CY552_MARNT |    2.4947 |       No       |             - | 
+   6 | sp|O52042|TONB_VIBCH |    2.5289 |       No       |             - | 
+   7 | sp|P57003|TONB_NEIMA |    2.5315 |       No       |             - | 
+   8 | sp|P07497|CYC6_SYNP6 |    2.5349 |       No       |             - | 
+   9 | sp|O06432|TONB_NEIGO |    2.5553 |       No       |             - | 
+  10 | sp|O51810|TONB_HAEDU |    2.5713 |       No       |             - | 
+  11 | sp|P0ADA3|NLPD_ECOLI |    2.6000 |       No       |             - | 
+  12 | sp|Q6ACU3|Y2102_LEIXX |    2.6113 |       No       |             - | 
+  13 | sp|Q1C0X4|DSBD_YERPA |    2.6562 |       No       |             - | 
+  14 | sp|P9WG31|RPFA_MYCTU |    2.6704 |       No       |             - | 
+  15 | sp|Q9FN39|ENL01_ARATH |    2.6772 |       No       |             - | 
+
+Method: neural
+Query: A0A009IB02
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P10802|ODP2_AZOVI |    1.1889 |      Yes       |         45.8% | 
+   2 | sp|P11961|ODP2_GEOSE |    1.9830 |      Yes       |         33.0% | 
+   3 | sp|Q9SQI8|ODP24_ARATH |    2.0060 |      Yes       |         28.8% | 
+   4 | sp|P49786|BCCP_BACSU |    2.0085 |       No       |             - | 
+   5 | sp|P22439|ODPX_BOVIN |    2.1937 |      Yes       |         25.5% | 
+   6 | sp|P43874|BCCP_HAEIN |    2.2208 |      Yes       |         41.4% | 
+   7 | sp|P29337|BCCP_STRMU |    2.2889 |      Yes       |         41.4% | 
+   8 | sp|P02904|BCCP_PROFR |    2.3510 |      Yes       |         39.7% | 
+   9 | sp|P0ABE1|BCCP_SHIFL |    2.4434 |      Yes       |         36.2% | 
+  10 | sp|Q06881|BCCP_NOSS1 |    2.4752 |      Yes       |         31.9% | 
+  11 | sp|Q68XI8|ODO2_RICTY |    2.5510 |      Yes       |         28.3% | 
+  12 | sp|B5XWP9|RNFC_KLEP3 |    2.5566 |       No       |             - | 
+  13 | sp|A9N025|RSXC_SALPB |    2.6264 |       No       |             - | 
+  14 | sp|A8AH10|RNFC_CITK8 |    2.6439 |       No       |             - | 
+  15 | sp|P39099|DEGQ_ECOLI |    2.6563 |       No       |             - | 
+
+
+================================================================================
+
+Query Protein: A0A010Q3W2
+N = 50 
+
+Method: lsh
+Query: A0A010Q3W2
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A3LPG0|TRM82_PICST |    1.9440 |       No       |             - | 
+   2 | sp|O42996|YBC5_SCHPO |    2.3035 |       No       |         21.0% | 
+   3 | sp|Q6PBU7|UQCC2_DANRE |    2.6999 |       No       |             - | 
+
+Method: hypercube
+Query: A0A010Q3W2
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q8BXK8|AGAP1_MOUSE |    1.9967 |       No       |             - | 
+   2 | sp|Q7ZVF3|SDHA_DANRE |    2.0520 |       No       |             - | 
+   3 | sp|A6WU68|RSMJ_SHEB8 |    2.0877 |       No       |             - | 
+   4 | sp|P30376|1A02_GORGO |    2.0999 |       No       |             - | 
+   5 | sp|Q39I64|UVRC_BURL3 |    2.1201 |       No       |             - | 
+   6 | sp|P30387|1C04_GORGO |    2.1292 |       No       |             - | 
+   7 | sp|P30388|1OKO_GORGO |    2.1389 |       No       |             - | 
+   8 | sp|B4SYE2|MNMG_SALNS |    2.1404 |       No       |             - | 
+   9 | sp|P56960|EXOSX_MOUSE |    2.1435 |       No       |             - | 
+  10 | sp|O60308|CE104_HUMAN |    2.1496 |       No       |             - | 
+  11 | sp|P39053|DYN1_MOUSE |    2.1539 |       No       |             - | 
+  12 | sp|P16258|OSBP1_RABIT |    2.1690 |       No       |             - | 
+  13 | sp|Q8BIG4|FBX28_MOUSE |    2.1761 |       No       |             - | 
+  14 | sp|A8BM50|ATAT_GIAIC |    2.1992 |       No       |             - | 
+  15 | sp|Q9D6T0|NOSIP_MOUSE |    2.2010 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A010Q3W2
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|D1ZEM6|LIS12_SORMK |    1.1494 |       No       |         27.1% | 
+   2 | sp|Q2UUT4|CMR1_ASPOR |    1.1791 |       No       |             - | 
+   3 | sp|A2QI22|YTM1_ASPNC |    1.2346 |       No       |         31.2% | 
+   4 | sp|P0CS56|CMR1_CRYNJ |    1.2372 |       No       |             - | 
+   5 | sp|A1CXL0|YTM1_NEOFI |    1.2435 |       No       |         28.6% | 
+   6 | sp|P0CS29|ATG18_CRYNB |    1.2859 |       No       |             - | 
+   7 | sp|Q9S7I8|CDC22_ARATH |    1.2982 |       No       |         29.4% | 
+   8 | sp|Q9NRL3|STRN4_HUMAN |    1.3099 |       No       |         28.3% | 
+   9 | sp|Q9SU78|MSI5_ARATH |    1.3118 |       No       |         27.9% | 
+  10 | sp|Q756D0|YTM1_EREGS |    1.3163 |       No       |         23.5% | 
+  11 | sp|Q9P7C0|YKU5_SCHPO |    1.3181 |       No       |         22.2% | 
+  12 | sp|A2RAG5|ATG18_ASPNC |    1.3256 |       No       |             - | 
+  13 | sp|C1GB49|LIS1_PARBD |    1.3258 |       No       |         28.6% | 
+  14 | sp|O35828|CORO7_RAT |    1.3315 |       No       |         24.4% | 
+  15 | sp|Q8VYZ5|PWP2_ARATH |    1.3515 |      Yes       |         26.4% | 
+
+Method: ivfpq
+Query: A0A010Q3W2
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A1CXL0|YTM1_NEOFI |    1.5274 |       No       |         28.6% | 
+   2 | sp|Q9NRL3|STRN4_HUMAN |    1.5407 |       No       |         28.3% | 
+   3 | sp|Q4PA27|JIP5_MYCMD |    1.5410 |       No       |             - | 
+   4 | sp|A2QI22|YTM1_ASPNC |    1.5426 |       No       |         31.2% | 
+   5 | sp|Q8BX09|RBBP5_MOUSE |    1.5517 |       No       |         30.0% | 
+   6 | sp|Q9P7C0|YKU5_SCHPO |    1.5532 |       No       |         22.2% | 
+   7 | sp|Q2UUT4|CMR1_ASPOR |    1.5569 |       No       |             - | 
+   8 | sp|Q652L2|HIRA_ORYSJ |    1.5574 |       No       |         34.9% | 
+   9 | sp|Q8CFJ9|WDR24_MOUSE |    1.5581 |       No       |         25.5% | 
+  10 | sp|Q8TEB1|DCA11_HUMAN |    1.5607 |       No       |         21.0% | 
+  11 | sp|Q9ZT66|E134_MAIZE |    1.5680 |       No       |             - | 
+  12 | sp|A8NZM5|JIP5_COPC7 |    1.5725 |       No       |         22.4% | 
+  13 | sp|O82266|SWA1_ARATH |    1.5736 |      Yes       |         26.7% | 
+  14 | sp|A1CBB8|ATG18_ASPCL |    1.5760 |       No       |             - | 
+  15 | sp|Q8VYZ5|PWP2_ARATH |    1.5793 |      Yes       |         26.4% | 
+
+Method: neural
+Query: A0A010Q3W2
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|D1ZEM6|LIS12_SORMK |    1.1494 |       No       |         27.1% | 
+   2 | sp|Q2UUT4|CMR1_ASPOR |    1.1791 |       No       |             - | 
+   3 | sp|A2QI22|YTM1_ASPNC |    1.2346 |       No       |         31.2% | 
+   4 | sp|P0CS56|CMR1_CRYNJ |    1.2372 |       No       |             - | 
+   5 | sp|A1CXL0|YTM1_NEOFI |    1.2435 |       No       |         28.6% | 
+   6 | sp|P0CS29|ATG18_CRYNB |    1.2859 |       No       |             - | 
+   7 | sp|Q9S7I8|CDC22_ARATH |    1.2982 |       No       |         29.4% | 
+   8 | sp|Q9NRL3|STRN4_HUMAN |    1.3099 |       No       |         28.3% | 
+   9 | sp|Q9SU78|MSI5_ARATH |    1.3118 |       No       |         27.9% | 
+  10 | sp|Q756D0|YTM1_EREGS |    1.3163 |       No       |         23.5% | 
+  11 | sp|Q9P7C0|YKU5_SCHPO |    1.3181 |       No       |         22.2% | 
+  12 | sp|A2RAG5|ATG18_ASPNC |    1.3256 |       No       |             - | 
+  13 | sp|C1GB49|LIS1_PARBD |    1.3258 |       No       |         28.6% | 
+  14 | sp|O35828|CORO7_RAT |    1.3315 |       No       |         24.4% | 
+  15 | sp|Q8VYZ5|PWP2_ARATH |    1.3515 |      Yes       |         26.4% | 
+
+
+================================================================================
+
+Query Protein: A0A010Q8R4
+N = 50 
+
+Method: lsh
+Query: A0A010Q8R4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P37841|UCRI_SOLTU |    1.8228 |       No       |             - | 
+   2 | sp|Q12230|LSP1_YEAST |    1.9052 |       No       |             - | 
+   3 | sp|D1ZIW5|CHO2_SORMK |    1.9758 |       No       |             - | 
+   4 | sp|Q3APK9|BCHN_CHLCH |    2.2563 |       No       |             - | 
+   5 | sp|A6V8R5|Y4096_PSEP7 |    2.4782 |       No       |             - | 
+   6 | sp|B7UW25|Y3887_PSEA8 |    2.4782 |       No       |             - | 
+   7 | sp|Q1CW51|CAS2_MYXXD |    2.4886 |       No       |             - | 
+
+Method: hypercube
+Query: A0A010Q8R4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|A8XSW2|WDR48_CAEBR |    1.6059 |       No       |             - | 
+   2 | sp|Q2TZM9|RMT2_ASPOR |    1.7267 |       No       |             - | 
+   3 | sp|W6QJR3|ANUJ_PENRF |    1.8396 |       No       |             - | 
+   4 | sp|A0A455M7R7|NTNK_NECSZ |    1.9085 |       No       |             - | 
+   5 | sp|Q2QLA4|ASZ1_HORSE |    2.1035 |       No       |             - | 
+   6 | sp|Q5REX5|ABHDA_PONAB |    2.1428 |       No       |             - | 
+   7 | sp|A0A0E4AE72|AQDC1_RHOER |    2.1712 |       No       |             - | 
+   8 | sp|A6NIN4|RN227_HUMAN |    2.2920 |       No       |             - | 
+   9 | sp|A7FJY2|LOLA_YERP3 |    2.4483 |       No       |             - | 
+  10 | sp|P0AC89|GM4D_ECOL6 |    2.4525 |       No       |             - | 
+  11 | sp|Q8MVB6|CYTL_IXOSC |    2.5119 |       No       |             - | 
+  12 | sp|P49636|RL40_NICSY |    2.5535 |       No       |             - | 
+  13 | sp|Q9JJZ8|CNGA3_MOUSE |    2.5815 |       No       |             - | 
+  14 | sp|A4XKA4|DNAK_CALS8 |    2.5879 |       No       |             - | 
+  15 | sp|Q06952|GM4D_VIBCH |    2.5983 |       No       |             - | 
+
+Method: ivfflat
+Query: A0A010Q8R4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q9P4R5|CREC_EMENI |    1.2205 |       No       |             - | 
+   2 | sp|Q652L2|HIRA_ORYSJ |    1.2259 |       No       |             - | 
+   3 | sp|P0CS56|CMR1_CRYNJ |    1.2439 |       No       |             - | 
+   4 | sp|P0CS29|ATG18_CRYNB |    1.2683 |       No       |             - | 
+   5 | sp|Q5NVM2|DC1I2_PONAB |    1.3301 |       No       |             - | 
+   6 | sp|Q2UUT4|CMR1_ASPOR |    1.3410 |       No       |             - | 
+   7 | sp|Q6CXX3|HIR1_KLULA |    1.3490 |      Yes       |         26.1% | 
+   8 | sp|A1CBB8|ATG18_ASPCL |    1.3727 |       No       |             - | 
+   9 | sp|Q9P7C0|YKU5_SCHPO |    1.3789 |       No       |             - | 
+  10 | sp|Q24246|DYIN_DROME |    1.3855 |       No       |             - | 
+  11 | sp|A2RAG5|ATG18_ASPNC |    1.3876 |       No       |             - | 
+  12 | sp|Q9SU78|MSI5_ARATH |    1.3966 |      Yes       |         26.4% | 
+  13 | sp|A1DE24|ATG18_NEOFI |    1.4319 |       No       |             - | 
+  14 | sp|Q9VKK2|WDR59_DROME |    1.4335 |       No       |             - | 
+  15 | sp|Q8BX09|RBBP5_MOUSE |    1.4391 |      Yes       |         21.4% | 
+
+Method: ivfpq
+Query: A0A010Q8R4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|P0CP70|ATG1_CRYNJ |    1.5406 |       No       |             - | 
+   2 | sp|A2Y5T7|SNAT1_ORYSI |    1.5520 |       No       |             - | 
+   3 | sp|Q0U9D6|DUS3_PHANO |    1.5583 |       No       |             - | 
+   4 | sp|Q2U3W4|TRM61_ASPOR |    1.5679 |       No       |             - | 
+   5 | sp|Q4ICG8|LCMT1_GIBZE |    1.5858 |       No       |             - | 
+   6 | sp|Q4UWF4|XOPAC_XANC8 |    1.5858 |       No       |             - | 
+   7 | sp|P0CS56|CMR1_CRYNJ |    1.5876 |       No       |             - | 
+   8 | sp|Q6VMB4|PMIP_LEUGO |    1.5954 |       No       |             - | 
+   9 | sp|B9EHT4|CLIP3_MOUSE |    1.5962 |       No       |             - | 
+  10 | sp|B8M853|PFF1_TALSN |    1.6060 |       No       |             - | 
+  11 | sp|Q2HFL8|PMIP_CHAGB |    1.6083 |       No       |             - | 
+  12 | sp|Q7XIT1|IRE1_ORYSJ |    1.6110 |       No       |             - | 
+  13 | sp|A4R254|PFF1_PYRO7 |    1.6117 |       No       |             - | 
+  14 | sp|A7EI93|IPI1_SCLS1 |    1.6135 |       No       |             - | 
+  15 | sp|Q2PAY2|ROP18_TOXGO |    1.6157 |       No       |             - | 
+
+Method: neural
+Query: A0A010Q8R4
+Rank | Neighbor ID |   L2 Dist | In BLAST Top-N? | BLAST Identity | Bio comment
+--------------------------------------------------------------------------------------
+   1 | sp|Q9P4R5|CREC_EMENI |    1.2205 |       No       |             - | 
+   2 | sp|Q652L2|HIRA_ORYSJ |    1.2259 |       No       |             - | 
+   3 | sp|P0CS56|CMR1_CRYNJ |    1.2439 |       No       |             - | 
+   4 | sp|P0CS29|ATG18_CRYNB |    1.2683 |       No       |             - | 
+   5 | sp|Q5NVM2|DC1I2_PONAB |    1.3301 |       No       |             - | 
+   6 | sp|Q2UUT4|CMR1_ASPOR |    1.3410 |       No       |             - | 
+   7 | sp|Q6CXX3|HIR1_KLULA |    1.3490 |      Yes       |         26.1% | 
+   8 | sp|A1CBB8|ATG18_ASPCL |    1.3727 |       No       |             - | 
+   9 | sp|Q9P7C0|YKU5_SCHPO |    1.3789 |       No       |             - | 
+  10 | sp|Q24246|DYIN_DROME |    1.3855 |       No       |             - | 
+  11 | sp|A2RAG5|ATG18_ASPNC |    1.3876 |       No       |             - | 
+  12 | sp|Q9SU78|MSI5_ARATH |    1.3966 |      Yes       |         26.4% | 
+  13 | sp|A1DE24|ATG18_NEOFI |    1.4319 |       No       |             - | 
+  14 | sp|Q9VKK2|WDR59_DROME |    1.4335 |       No       |             - | 
+  15 | sp|Q8BX09|RBBP5_MOUSE |    1.4391 |      Yes       |         21.4% | 
+
+
+================================================================================

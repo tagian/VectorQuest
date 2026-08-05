@@ -1,0 +1,189 @@
+<lsh>
+
+Query: 0
+Nearest neighbor-1: image_id_in_data_set = 1796
+distanceApproximate: 3.19128
+distanceTrue: 1.68666
+
+Query: 1
+
+Query: 2
+
+Query: 3
+
+Query: 4
+Nearest neighbor-1: image_id_in_data_set = 20069
+distanceApproximate: 0.642062
+distanceTrue: 0.639189
+Nearest neighbor-2: image_id_in_data_set = 33781
+distanceApproximate: 2.1358
+distanceTrue: 0.642062
+
+Query: 5
+Nearest neighbor-1: image_id_in_data_set = 27392
+distanceApproximate: 0.570223
+distanceTrue: 0.570223
+Nearest neighbor-2: image_id_in_data_set = 20589
+distanceApproximate: 2.1825
+distanceTrue: 0.887317
+Nearest neighbor-3: image_id_in_data_set = 28866
+distanceApproximate: 2.1896
+distanceTrue: 0.915426
+Nearest neighbor-4: image_id_in_data_set = 25634
+distanceApproximate: 2.1896
+distanceTrue: 0.95051
+Nearest neighbor-5: image_id_in_data_set = 30556
+distanceApproximate: 2.20977
+distanceTrue: 0.955338
+Nearest neighbor-6: image_id_in_data_set = 9061
+distanceApproximate: 2.29166
+distanceTrue: 0.987301
+Nearest neighbor-7: image_id_in_data_set = 19198
+distanceApproximate: 2.60509
+distanceTrue: 0.998897
+Nearest neighbor-8: image_id_in_data_set = 47422
+distanceApproximate: 2.89208
+distanceTrue: 1.0088
+
+Query: 6
+Nearest neighbor-1: image_id_in_data_set = 35791
+distanceApproximate: 0.868927
+distanceTrue: 0.6813
+Nearest neighbor-2: image_id_in_data_set = 32396
+distanceApproximate: 0.959433
+distanceTrue: 0.740448
+Nearest neighbor-3: image_id_in_data_set = 26208
+distanceApproximate: 1.67346
+distanceTrue: 0.75979
+Nearest neighbor-4: image_id_in_data_set = 39136
+distanceApproximate: 1.91611
+distanceTrue: 0.792023
+Nearest neighbor-5: image_id_in_data_set = 2666
+distanceApproximate: 1.98436
+distanceTrue: 0.792095
+Nearest neighbor-6: image_id_in_data_set = 27843
+distanceApproximate: 1.99283
+distanceTrue: 0.796067
+Nearest neighbor-7: image_id_in_data_set = 35731
+distanceApproximate: 2.07414
+distanceTrue: 0.805965
+Nearest neighbor-8: image_id_in_data_set = 43125
+distanceApproximate: 2.17863
+distanceTrue: 0.806772
+Nearest neighbor-9: image_id_in_data_set = 4596
+distanceApproximate: 2.17863
+distanceTrue: 0.828428
+Nearest neighbor-10: image_id_in_data_set = 32005
+distanceApproximate: 2.27291
+distanceTrue: 0.831558
+Nearest neighbor-11: image_id_in_data_set = 25538
+distanceApproximate: 2.37911
+distanceTrue: 0.837495
+Nearest neighbor-12: image_id_in_data_set = 23252
+distanceApproximate: 2.43382
+distanceTrue: 0.840237
+
+Query: 7
+Nearest neighbor-1: image_id_in_data_set = 10000
+distanceApproximate: 0.520568
+distanceTrue: 0.518714
+Nearest neighbor-2: image_id_in_data_set = 18373
+distanceApproximate: 1.2333
+distanceTrue: 0.520568
+Nearest neighbor-3: image_id_in_data_set = 44856
+distanceApproximate: 1.6976
+distanceTrue: 0.521355
+Nearest neighbor-4: image_id_in_data_set = 9261
+distanceApproximate: 2.04931
+distanceTrue: 0.573446
+Nearest neighbor-5: image_id_in_data_set = 13034
+distanceApproximate: 2.2971
+distanceTrue: 0.578719
+
+Query: 8
+Nearest neighbor-1: image_id_in_data_set = 11117
+distanceApproximate: 1.95683
+distanceTrue: 1.2698
+Nearest neighbor-2: image_id_in_data_set = 14382
+distanceApproximate: 2.02541
+distanceTrue: 1.28863
+Nearest neighbor-3: image_id_in_data_set = 36074
+distanceApproximate: 2.09053
+distanceTrue: 1.35214
+Nearest neighbor-4: image_id_in_data_set = 19926
+distanceApproximate: 2.0982
+distanceTrue: 1.43652
+Nearest neighbor-5: image_id_in_data_set = 6430
+distanceApproximate: 2.1925
+distanceTrue: 1.43793
+Nearest neighbor-6: image_id_in_data_set = 21577
+distanceApproximate: 2.25627
+distanceTrue: 1.44917
+Nearest neighbor-7: image_id_in_data_set = 42922
+distanceApproximate: 2.27025
+distanceTrue: 1.45215
+Nearest neighbor-8: image_id_in_data_set = 48994
+distanceApproximate: 2.29852
+distanceTrue: 1.45441
+Nearest neighbor-9: image_id_in_data_set = 11917
+distanceApproximate: 2.33949
+distanceTrue: 1.45701
+Nearest neighbor-10: image_id_in_data_set = 13595
+distanceApproximate: 2.42149
+distanceTrue: 1.45701
+Nearest neighbor-11: image_id_in_data_set = 37636
+distanceApproximate: 2.48667
+distanceTrue: 1.46125
+Nearest neighbor-12: image_id_in_data_set = 32633
+distanceApproximate: 2.85403
+distanceTrue: 1.47993
+Nearest neighbor-13: image_id_in_data_set = 17213
+distanceApproximate: 2.86372
+distanceTrue: 1.48151
+
+Query: 9
+
+Query: 10
+Nearest neighbor-1: image_id_in_data_set = 14587
+distanceApproximate: 1.94403
+distanceTrue: 1.14936
+Nearest neighbor-2: image_id_in_data_set = 13178
+distanceApproximate: 2.30346
+distanceTrue: 1.17909
+Nearest neighbor-3: image_id_in_data_set = 23168
+distanceApproximate: 2.6999
+distanceTrue: 1.23455
+
+Query: 11
+Nearest neighbor-1: image_id_in_data_set = 12666
+distanceApproximate: 1.82276
+distanceTrue: 1.2205
+Nearest neighbor-2: image_id_in_data_set = 18155
+distanceApproximate: 1.90522
+distanceTrue: 1.22592
+Nearest neighbor-3: image_id_in_data_set = 18633
+distanceApproximate: 1.97584
+distanceTrue: 1.24391
+Nearest neighbor-4: image_id_in_data_set = 3091
+distanceApproximate: 2.25635
+distanceTrue: 1.26826
+Nearest neighbor-5: image_id_in_data_set = 36046
+distanceApproximate: 2.47818
+distanceTrue: 1.33011
+Nearest neighbor-6: image_id_in_data_set = 24893
+distanceApproximate: 2.47818
+distanceTrue: 1.34097
+Nearest neighbor-7: image_id_in_data_set = 24655
+distanceApproximate: 2.48855
+distanceTrue: 1.34895
+
+Average AF: 0.908454
+Recall@N: 0.00833333
+QPS: 1621.68
+tApproximateAverage: 0.000616645
+tTrueAverage: 0.0458919
+
+N: 50
+Dataset count: 0
+Query count: 0
+Dataset type: protein
